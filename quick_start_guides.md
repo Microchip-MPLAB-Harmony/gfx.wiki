@@ -16,16 +16,15 @@ Follow the tutorial found in MPLAB Harmony Core Library Help > Creating Your Fir
 **SAM E70 Xplained Ultra board with 4.3” WQVGA Display**
 There are two programming options. The primary option is the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. The secondary option is via the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). The image below shows both the EDBG and the ICD4 connection options:
 
-![Microchip Technology](images/QSG%60%Seconds%Final%Setup.png)
-![Microchip Technology](images/gfx_ovr%20Pixels%20Per%20Inch.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Setup.png)
  
 Configuring the 4.3” WQVGA Display requires disconnecting the ribbon cable that connects the display to the interposer board.
 
-![Microchip Technology](images/QSG%60%Seconds%Bottom%of%WQVGA%Display.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Bottom%of%20WQVGA%20Display.png)
 
 First, release the ribbon cable from the interposer board. Next, release the black clamp on the E70’s J2 connector and turn the display over. Finally, insert the ribbon cable into J2 and close the clamp.
 
-![Microchip Technology](images/QSG%60%Seconds%Connecting%Ribbon%Cable.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
 
 The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
 **Tutorial Steps**
