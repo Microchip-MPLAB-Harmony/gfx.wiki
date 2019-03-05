@@ -81,53 +81,45 @@ After rearranging the components:
 
 Next, the MHGC’s Welcome Dialog should appear. Click the first icon to create a new graphics design.
 
-# Insert image here QSG 60 mhgc welcome dialog
+![Microchip Technology](images/QSG 60 Seconds MHGC Welcome Dialog.png)
 
 If the Welcome Dialog does not appear, it is because it had been disabled previously. In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
-
-# Insert image here QSG 60 create new design
+![Microchip Technology](images/QSG 60 Seconds Create New Design.png)
 
 NOTE: The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
 
-
-# Insert image here QSG 60 reenable welcome dialog
+![Microchip Technology](images/QSG 60 Seconds Reenable Welcome Dialog.png)
 
 8. In the New Project Wizard, for the Color Mode step, select RGB_565 and hit NEXT.
 9. For the Memory Size step, accept the default Flash Memory Size and hit NEXT.
 10. For the Project Type step, chose the second option to create a new project using a basic template:
 
-# Insert image here QSG 60 new project wizard type
+![Microchip Technology](images/QSG 60 Seconds New Project Wizard New Project Type.png)
 
 The MHGC window should now show:
 
-
-# Insert image here QSG 60 screen design
+![Microchip Technology](images/QSG 60 Seconds MHGC Screen Design.png)
 
 11. Launch the Pin Configuration tool and verify that the display is correctly setup:
 
-# Insert image here QSG 60 launch pin design tool
-
-
-# Insert image here QSG 60 launch pin diagram
+![Microchip Technology](images/QSG 60 Seconds Launch Pin Config Tool.png)
 
 12. Generate the application’s code for the first time. Select the Generate Code button of MHC’s window:
 
-# Insert image here QSG 60 generate code
+![Microchip Technology](images/QSG 60 Seconds Generate Code.png)
 
 Save the project’s configuration (any name will do for the .xml file):
 
-
-# Insert image here QSG 60 modify config save as
+![Microchip Technology](images/QSG 60 Seconds Modified Config Save As.png)
 
 Select USER_ALL as the Merge Strategy : 
 
-# Insert image here QSG 60 generate progect USER_AS
+![Microchip Technology](images/QSG 60 Seconds Generate Project USER_ALL.png)
 
 Click Generate: 
 
-
-# Insert image here QSG 60 click generate
+![Microchip Technology](images/QSG 60 Seconds Click Generate.png)
 
 Now the project’s initial software has been configured.
 
