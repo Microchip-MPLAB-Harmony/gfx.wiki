@@ -13,21 +13,20 @@ Before beginning this tutorial, ensure that the MPLAB X IDE is installed and nec
 Follow the tutorial found in MPLAB Harmony Core Library Help > Creating Your First Project to first learn about the basics of software development using MPLAB Harmony. Successfully completing the tutorial can serve as a confirmation of the software setup.
 
 **Configuring the Hardware**
-**SAM E70 Xplained Ultra board with 4.3î WQVGA Display**
+**SAM E70 Xplained Ultra board with 4.3‚Äù WQVGA Display**
 There are two programming options. The primary option is the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. The secondary option is via the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). The image below shows both the EDBG and the ICD4 connection options:
 
-# Insert image here QSG 60
+![Microchip Technology](images/QSG%60%Seconds%Final%Setup.png)
  
-Configuring the 4.3î WQVGA Display requires disconnecting the ribbon cable that connects the display to the interposer board.
+Configuring the 4.3‚Äù WQVGA Display requires disconnecting the ribbon cable that connects the display to the interposer board.
 
-# Insert image here QSG 60 WQVGA
+![Microchip Technology](images/QSG%60%Seconds%Bottom%of%WQVGA%Display.png)
 
-First, release the ribbon cable from the interposer board. Next, release the black clamp on the E70ís J2 connector and turn the display over. Finally, insert the ribbon cable into J2 and close the clamp.
+First, release the ribbon cable from the interposer board. Next, release the black clamp on the E70‚Äôs J2 connector and turn the display over. Finally, insert the ribbon cable into J2 and close the clamp.
 
+![Microchip Technology](images/QSG%60%Seconds%Connecting%Ribbon%Cable.png)
 
-# Insert image here QSG 60 connecting ribbon
-
-The board and display are powered by a Micro B ñ USB A cable from PC to the ìDebug USBî port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
+The board and display are powered by a Micro B ‚Äì USB A cable from PC to the ‚ÄúDebug USB‚Äù port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
 **Tutorial Steps**
 1. Launch the MPLAB X IDE. From the File pull-down menu, select New Project. (This will bring up the New Project dialog window.)
 
@@ -39,28 +38,28 @@ The board and display are powered by a Micro B ñ USB A cable from PC to the ìDeb
 # Insert image here QSG 60 choose project
 
 3. In the New Project dialog window, fill in or select the information needed as follows:
-ï Harmony Path - be sure it is pointing to the MPLAB Harmony framework installation.
-ï Project Name - Type in MyProject or some other name.
-ï For the SAM E70 Xplained Ultra board, select the ATSAME70Q21B as the target device.
+‚Ä¢ Harmony Path - be sure it is pointing to the MPLAB Harmony framework installation.
+‚Ä¢ Project Name - Type in MyProject or some other name.
+‚Ä¢ For the SAM E70 Xplained Ultra board, select the ATSAME70Q21B as the target device.
 The New Project dialog should show the following:
 
 # Insert image here QSG 60 new project and loc
 
 Select Finish when done.
-4. In the MPLAB Harmony Launcher dialog window select the Launch Path that corresponds to the Harmony installation to be used. In the example below, both MPLAB X IDEís default configuration and the projectís path point to the same MPLAB Harmony installation:
+4. In the MPLAB Harmony Launcher dialog window select the Launch Path that corresponds to the Harmony installation to be used. In the example below, both MPLAB X IDE‚Äôs default configuration and the project‚Äôs path point to the same MPLAB Harmony installation:
 
 # Insert image here QSG 60 harmony launcher
 
-The select the Launch button. When the ìConfiguration Database Setupî dialog window appears, just select Launch:
+The select the Launch button. When the ‚ÄúConfiguration Database Setup‚Äù dialog window appears, just select Launch:
 
 
 # Insert image here QSG 60 config
 
-MHCís component graph should show:
+MHC‚Äôs component graph should show:
 
 # Insert image here QSG 60 project graph
 
-5. In the MHCís Available Components panel drag and drop the SAM E70 Xplained Ultra BSP onto the projectís Component
+5. In the MHC‚Äôs Available Components panel drag and drop the SAM E70 Xplained Ultra BSP onto the project‚Äôs Component
 Graph
 
 # Insert image here QSG 60 BSP
@@ -81,7 +80,7 @@ After rearranging the components:
 
 # Insert image here QSG 60 launch mhgc
 
-Next, the MHGCís Welcome Dialog should appear. Click the first icon to create a new graphics design.
+Next, the MHGC‚Äôs Welcome Dialog should appear. Click the first icon to create a new graphics design.
 
 # Insert image here QSG 60 mhgc welcome dialog
 
@@ -90,7 +89,7 @@ If the Welcome Dialog does not appear, it is because it had been disabled previo
 
 # Insert image here QSG 60 create new design
 
-NOTE: The Welcome Dialog can be re-enabled by using MHGCís File > Settings > General menu:
+NOTE: The Welcome Dialog can be re-enabled by using MHGC‚Äôs File > Settings > General menu:
 
 
 # Insert image here QSG 60 reenable welcome dialog
@@ -113,11 +112,11 @@ The MHGC window should now show:
 
 # Insert image here QSG 60 launch pin diagram
 
-12. Generate the applicationís code for the first time. Select the Generate Code button of MHCís window:
+12. Generate the application‚Äôs code for the first time. Select the Generate Code button of MHC‚Äôs window:
 
 # Insert image here QSG 60 generate code
 
-Save the projectís configuration (any name will do for the .xml file):
+Save the project‚Äôs configuration (any name will do for the .xml file):
 
 
 # Insert image here QSG 60 modify config save as
@@ -131,7 +130,7 @@ Click Generate:
 
 # Insert image here QSG 60 click generate
 
-Now the projectís initial software has been configured.
+Now the project‚Äôs initial software has been configured.
 
 NOTE: Here is a brief explanation of the different merge strategies that are available:
 * ALL: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
@@ -139,10 +138,10 @@ NOTE: Here is a brief explanation of the different merge strategies that are ava
 * USER_RECENT: The user will be prompted with a merge window for all generated files that contain user modifications.
 * OVERWRITE: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
-Right mouse click on the projectís name and bring up the Project Properties dialog
+Right mouse click on the project‚Äôs name and bring up the Project Properties dialog
 
 
-Right mouse click on the projectís name and bring up the Project Properties dialog:
+Right mouse click on the project‚Äôs name and bring up the Project Properties dialog:
 
 
 # Insert image here QSG 60 modify project properties
@@ -171,7 +170,7 @@ The follow should appear on the display:
 
 Next Steps
 Learn how to add events to the project: MPLAB Harmony Graphics Library Help > Quick Start Guides > Graphics and Touch Quick Start Guides > Adding an Event to the Aria Quickstart Demonstration
-Learn how to use phantom buttons to improve touch performance: MPLAB Harmony Graphics Library Help > MPLAB Harmony Graphics Composer Userís Guide > Advanced Topics > Improved Touch Performance with Phantom Buttons
+Learn how to use phantom buttons to improve touch performance: MPLAB Harmony Graphics Library Help > MPLAB Harmony Graphics Composer User‚Äôs Guide > Advanced Topics > Improved Touch Performance with Phantom Buttons
 
 
 ## Adding an Event to the Aria Quickstart Demonstration
@@ -180,12 +179,12 @@ Learn how to use phantom buttons to improve touch performance: MPLAB Harmony Gra
 Summary
 Provides a step-by-step guide to adding simple events to the Aria Quickstart demonstration project.
 Description
-This Quick Start tutorial shows how to add a simple event to the Aria Quickstart demonstrationís button. For details on how to load, build, program, and run this project, see MPLAB Harmony Graphics Library Help > Graphics Demonstrations > Demonstrations > aria_quickstart.
+This Quick Start tutorial shows how to add a simple event to the Aria Quickstart demonstration‚Äôs button. For details on how to load, build, program, and run this project, see MPLAB Harmony Graphics Library Help > Graphics Demonstrations > Demonstrations > aria_quickstart.
 
 The steps are as follows:
 Launch the MPLAB Harmony Configurator:
 
-Open the projectís default saved state:
+Open the project‚Äôs default saved state:
 
 When the Configuration Database Setup dialog appears, just hit Launch.
 Select the Graphics Composer from the MHC Pull-Down Menu which will open a
@@ -193,17 +192,17 @@ new window for the MPLAB Harmony Graphics Composer:
 
 
 
-In step 8, below, we will change the behavior of the screenís button by adding Pressed and Released events.
+In step 8, below, we will change the behavior of the screen‚Äôs button by adding Pressed and Released events.
 The Pressed event will change the text of the button. First, we must add the needed text. Select the Asset menu and click Strings.
 
 
-Click the Add icon, , and name the new string ìOuch_Stringî and then select Create.
+Click the Add icon, , and name the new string ‚ÄúOuch_String‚Äù and then select Create.
 
 
 Enter the string value of Ouch! Ouch! Ouch!. Next, Select TimesNewRoman12 as the font . On completion, the screen should show:
 
 When finished, close the String Asset dialog.
-Select the Composer Screen Designer panel and select the ButtonWidget1 (ìMake changes. Generate. Runî).
+Select the Composer Screen Designer panel and select the ButtonWidget1 (‚ÄúMake changes. Generate. Run‚Äù).
 
 Under the Properties Editor panel on the right side of the screen, the properties of ButtonWidget1 should appear. Enable the Pressed and Released events:
 
@@ -222,7 +221,7 @@ Close the Graphics Composer window and save the new design.
 
 In the MPLAB Harmony Configurator (MHC) window save the new configuration, since it has been modified. Generate code for this new project configuration by selecting the Generate icon (  ). Select Overwrite as the Merging Strategy, since we don't need to review all the changes made to the graphics design. The select the Generate button to generate the new code that implements the events that have just been added.
 Select the Run Main Project icon (  ) to build, load, and run this new configuration.
-After the project has loaded, click the ìMake changes. Generate. Run.î button. The buttonís text should change to Ouch! Ouch! Ouch! when pressed and revert back to the original text when released.
+After the project has loaded, click the ‚ÄúMake changes. Generate. Run.‚Äù button. The button‚Äôs text should change to Ouch! Ouch! Ouch! when pressed and revert back to the original text when released.
 
 
 
