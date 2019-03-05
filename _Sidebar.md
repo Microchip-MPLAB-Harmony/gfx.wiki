@@ -1,1 +1,1 @@
-"Quick Start Guides":https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/quick_start_guides
+[Quick Start Guides](quick_start_guides.md)
