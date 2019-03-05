@@ -77,49 +77,49 @@ After rearranging the components:
 
 7. Launch the Graphics Composer from the MHC Tools Menu:
 
-![Microchip Technology](images/QSG 60 Seconds Launch MHGC.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20MHGC.png)
 
 Next, the MHGC’s Welcome Dialog should appear. Click the first icon to create a new graphics design.
 
-![Microchip Technology](images/QSG 60 Seconds MHGC Welcome Dialog.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Welcome%20Dialog.png)
 
 If the Welcome Dialog does not appear, it is because it had been disabled previously. In the MPLAB Harmony Graphics Composer (MHGC) screen use the left-most icon to create a new graphics design.
 
-![Microchip Technology](images/QSG 60 Seconds Create New Design.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
 NOTE: The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
 
-![Microchip Technology](images/QSG 60 Seconds Reenable Welcome Dialog.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
 8. In the New Project Wizard, for the Color Mode step, select RGB_565 and hit NEXT.
 9. For the Memory Size step, accept the default Flash Memory Size and hit NEXT.
 10. For the Project Type step, chose the second option to create a new project using a basic template:
 
-![Microchip Technology](images/QSG 60 Seconds New Project Wizard New Project Type.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
 
 The MHGC window should now show:
 
-![Microchip Technology](images/QSG 60 Seconds MHGC Screen Design.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
 11. Launch the Pin Configuration tool and verify that the display is correctly setup:
 
-![Microchip Technology](images/QSG 60 Seconds Launch Pin Config Tool.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20Pin%20Config%20Tool.png)
 
 12. Generate the application’s code for the first time. Select the Generate Code button of MHC’s window:
 
-![Microchip Technology](images/QSG 60 Seconds Generate Code.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Generat%20Code.png)
 
 Save the project’s configuration (any name will do for the .xml file):
 
-![Microchip Technology](images/QSG 60 Seconds Modified Config Save As.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Modified%20Config%20Save%20As.png)
 
 Select USER_ALL as the Merge Strategy : 
 
-![Microchip Technology](images/QSG 60 Seconds Generate Project USER_ALL.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Project%20USER_ALL.png)
 
 Click Generate: 
 
-![Microchip Technology](images/QSG 60 Seconds Click Generate.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Click%20Generate.png)
 
 Now the project’s initial software has been configured.
 
@@ -134,30 +134,26 @@ Right mouse click on the project’s name and bring up the Project Properties di
 
 Right mouse click on the project’s name and bring up the Project Properties dialog:
 
-
-# Insert image here QSG 60 modify project properties
-
+![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
 Select the debugger (here ICD 4) and the XC32 compiler (here V2.15). Then hit OK.
 
 # Insert image here QSG 60 project properties mod
-
+![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
 
 If you are using the Embedded Debugger (EDBG) instead: 
 
 
 
-# Insert image here QSG 60 project properties mod2
+![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
 Build and run the project:
 
-
-# Insert image here QSG 60 run main project
+![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
 The follow should appear on the display:
 
-
-# Insert image here QSG 60 final display
+![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
 
 Next Steps
 Learn how to add events to the project: MPLAB Harmony Graphics Library Help > Quick Start Guides > Graphics and Touch Quick Start Guides > Adding an Event to the Aria Quickstart Demonstration
