@@ -31,11 +31,11 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 1. Launch the MPLAB X IDE. From the File pull-down menu, select New Project. (This will bring up the New Project dialog window.)
 
 
-# Insert image here QSG 60 new project
+![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project.png)
 
 2. On the New Project dialog window, be sure the project type is 32-bit MPLAB Harmony Project, then hit the Next > button.
 
-# Insert image here QSG 60 choose project
+![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Choose%20Project.png)
 
 3. In the New Project dialog window, fill in or select the information needed as follows:
 • Harmony Path - be sure it is pointing to the MPLAB Harmony framework installation.
@@ -43,42 +43,41 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 • For the SAM E70 Xplained Ultra board, select the ATSAME70Q21B as the target device.
 The New Project dialog should show the following:
 
-# Insert image here QSG 60 new project and loc
+![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Name%20and%20Loc.png)
 
 Select Finish when done.
 4. In the MPLAB Harmony Launcher dialog window select the Launch Path that corresponds to the Harmony installation to be used. In the example below, both MPLAB X IDE’s default configuration and the project’s path point to the same MPLAB Harmony installation:
 
-# Insert image here QSG 60 harmony launcher
+![Microchip Technology](images/QSG%2060%20Seconds%20Harmony%20Launcher%20Example.png)
 
 The select the Launch button. When the “Configuration Database Setup” dialog window appears, just select Launch:
 
-
-# Insert image here QSG 60 config
+![Microchip Technology](images/QSG%2060%20Seconds%20Config%20Database%20Setup.png)
 
 MHC’s component graph should show:
 
-# Insert image here QSG 60 project graph
+![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Project%20Graph.png)
 
 5. In the MHC’s Available Components panel drag and drop the SAM E70 Xplained Ultra BSP onto the project’s Component
 Graph
 
-# Insert image here QSG 60 BSP
+![Microchip Technology](images/QSG%2060%20Seconds%20Chose%20BSP.png)
 
 6. Next drag the Aria Graphics w/ PDA TM4301B Display graphics template onto the project graph:
 
-# Insert image here QSG 60 choose graphic template
+![Microchip Technology](images/QSG%2060%20Seconds%20Choose%20Graphics%20Template.png)
 
 Then answer Yes to all the dialogs that follow. The Project Graph should show:
 
-# Insert image here QSG 60 initial project graph
+![Microchip Technology](images/QSG%2060%20Seconds%20Initial%20Project%20Graph.png)
 
 After rearranging the components:
 
-# Insert image here QSG 60 final project graph
+![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Project%20Graph.png)
 
 7. Launch the Graphics Composer from the MHC Tools Menu:
 
-# Insert image here QSG 60 launch mhgc
+![Microchip Technology](images/QSG 60 Seconds Launch MHGC.png)
 
 Next, the MHGC’s Welcome Dialog should appear. Click the first icon to create a new graphics design.
 
