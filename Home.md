@@ -26,21 +26,21 @@ This topic covers key concepts in graphics.
 For someone new to graphics, this section provides definitions of basic concepts found in most discussions of graphics.
 * **Pixel**: A pixel is a physical point in a raster image, or the smallest addressable element in an all points addressable display device. The number of pixels per inch (PPI) is a metric for how finely the image is displayed:
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20Pixels%20Per%20Inch.png)
+![Microchip Technology](images/gfx_ovr%20Pixels%20Per%20Inch.png)
 
 * **Primitive**: A primitive is a basic building block for drawing to the screen: e.g. point, line, arc, circle, bar. Widgets are created by assembling multiple primitives.
 * **Widget**: A widget is a graphical object that is used to convey information or provide user input to the system.
 Examples of Widgets in MPLAB Harmony Graphics are: 
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20example%20widgets.png)
+![Microchip Technology](images/gfx_ovr%20example%20widgets.png)
 
 * **Font**: A set of type or characters of one style and size, for example:
 
-https://github.com/automaate/GFX_sandbox/blob/master/images/gfx_ovr%20font%20examples.png
+![Microchip Technology](images/gfx_ovr%20font%20examples.png
 
 * **Glyph**: A pixel representation of an individual character in a given typeface, such as Times New Roman or Arial. On a computer a Font is a digital collection of glyphs for a given typeface.
 * **BLIT**: Bit Block Transfer, a data operation that combines two or more bitmaps using Boolean functions. An example BLIT would
-* be to add an animated object (sprite) on top of a background image while ignoring the background (black) pixels in the sprite’s
+* be to add an animated object (sprite) on top of a background image while ignoring the background (black) pixels in the spriteâ€™s
 * bitmap.
 * **Layer**: The objects of a graphics design can be organized into a hierarchy with child objects inheriting properties from a parent object, which can also a child of another parent object higher in the hierarchy. Every design in MPLAB Harmony Graphics has a Layer0. Additional layers can be added in the Tree View panel to provide overlapping layers of objects which are all children of their parent layer.
 * **Sprite**: A small two-dimensional bit map that is added to a larger scene. Typically, sprites are used to simulate movement by quickly erasing a prior drawing and redrawing the sprite in a slightly different position.
@@ -54,7 +54,7 @@ Examples of color models are:
 * **RGBA 8888** (32 bpp, Red: 8 bits, Green 8 bits, Blue: 8 bits, Alpha: 8 Bits)
 * **Graphics Controller**: The peripheral of a processor or separate device responsible for driving the pixel data to the display.
 * **Frame Buffer**: The block of memory that stores the pixel data to be transferred to the screen. A Frame Buffer can be thought of
-* as a copy of the display’s pixel values.
+* as a copy of the displayâ€™s pixel values.
 * **Graphics Processor**: A dedicated hardware within the microcontroller designed to accelerate updating the frame buffer for primitives such as lines and rectangles and for bit block transfers (blits).
 
 Here is an example Display Hardware Block Diagram:
@@ -69,41 +69,41 @@ To manage all three elements, a modern graphics library uses parameterized data 
 To build screens using widgets, a what-you-see-is-what-you-get (WYSIWIG) design tool is essential. The GUI design tool should provide a pixel-exact representation of screen objects and provide quick iterations of object edits.
 There are many dimensions to a good Graphical User Interface Design:
 
-* **Language** – The GUI should support the user’s language.
-* **Graphics** – The GUI should have a modern, fresh look and be simple, complete, easy to understand.
-* **Motion** – When motion is used in the design, what does it signify? Is it merely for entertainment? Or does it provide additional
+* **Language** â€“ The GUI should support the userâ€™s language.
+* **Graphics** â€“ The GUI should have a modern, fresh look and be simple, complete, easy to understand.
+* **Motion** â€“ When motion is used in the design, what does it signify? Is it merely for entertainment? Or does it provide additional
 * **information** to the user?
-* **Information Design** – What information is the GUI communicating to the user? Is this information easy-to-understand and use?
-* **Interface Design** – How can the user manipulate the interface to accomplish useful tasks?
-* **Interaction Design** – How does the underlying software/firmware respond to user inputs? Do these responses improve or detract from the user’s experience?
-* **Programming** – How is the GUI implemented in the application? Is the implementation robust and error free?
+* **Information Design** â€“ What information is the GUI communicating to the user? Is this information easy-to-understand and use?
+* **Interface Design** â€“ How can the user manipulate the interface to accomplish useful tasks?
+* **Interaction Design** â€“ How does the underlying software/firmware respond to user inputs? Do these responses improve or detract from the userâ€™s experience?
+* **Programming** â€“ How is the GUI implemented in the application? Is the implementation robust and error free?
 
-There are several trends in today’s User Interface designs that can help keep a GUI design modern and fresh looking:
-* **Seamless Interface** – Minimize screen transitions. Bring up needed content without changing the application’s display or showing a lot of redraws. (Supported by double buffering, layers, mask colors.)
-* **Typography** – Big font headlines in combination with smooth animation is trending. It provides an eye-catching design without using additional content. (Supported by flexible font management tools which minimize the memory footprint of fonts and strings.)
-* **Gradient Transitions** – Smooth transitions from one gradient background to another to signify a specific action provides a very engaging user experience. (Gradient widget available.)
-* **Custom Illustrations** – Quality illustrations (graphics) in a unique style brings a better user experience and can keep the user coming back for more. If the illustrations look interesting, then users will expect to find even more of interest behind the interface. (Flexible support for images in multiple formats. Image compression supported.)
-* **Video** – Videos in a format that complements the look and feel of the GUI adds interest and can communicate complex ideas to the user. (Harmony 2 video demonstration examples. To be ported in future Harmony 3 release.) Strong Focus on the User Experience (UX) – Combine ease of use with a clean and convenient user interface. Don’t trade effectiveness for beauty. (Design iterations are fast and easy. User feedback can easily be added to any design.)
-* **Interaction** – Each interactive element in the design should provide immediate and smooth feedback to the user. (Event Management tool supports design of effective user interface.)
-* **Soothing Colors** – Give preference to a GUI palette with a calm pastel colors and avoid bright colors. (Flexible color schemes can be customized for a desired look and feel.)
+There are several trends in todayâ€™s User Interface designs that can help keep a GUI design modern and fresh looking:
+* **Seamless Interface** â€“ Minimize screen transitions. Bring up needed content without changing the applicationâ€™s display or showing a lot of redraws. (Supported by double buffering, layers, mask colors.)
+* **Typography** â€“ Big font headlines in combination with smooth animation is trending. It provides an eye-catching design without using additional content. (Supported by flexible font management tools which minimize the memory footprint of fonts and strings.)
+* **Gradient Transitions** â€“ Smooth transitions from one gradient background to another to signify a specific action provides a very engaging user experience. (Gradient widget available.)
+* **Custom Illustrations** â€“ Quality illustrations (graphics) in a unique style brings a better user experience and can keep the user coming back for more. If the illustrations look interesting, then users will expect to find even more of interest behind the interface. (Flexible support for images in multiple formats. Image compression supported.)
+* **Video** â€“ Videos in a format that complements the look and feel of the GUI adds interest and can communicate complex ideas to the user. (Harmony 2 video demonstration examples. To be ported in future Harmony 3 release.) Strong Focus on the User Experience (UX) â€“ Combine ease of use with a clean and convenient user interface. Donâ€™t trade effectiveness for beauty. (Design iterations are fast and easy. User feedback can easily be added to any design.)
+* **Interaction** â€“ Each interactive element in the design should provide immediate and smooth feedback to the user. (Event Management tool supports design of effective user interface.)
+* **Soothing Colors** â€“ Give preference to a GUI palette with a calm pastel colors and avoid bright colors. (Flexible color schemes can be customized for a desired look and feel.)
 
 ## Why use MPLAB Harmony Graphics?
 Why use MPLAB Harmony Graphics?
 ### Description
 Here are the prime reasons in using the MPLAB Harmony Graphics solution:
-* It’s Good
-* It’s Fast
-* It’s Free.
+* Itâ€™s Good
+* Itâ€™s Fast
+* Itâ€™s Free.
 ### It's Good
 MPLAB Harmony Graphics is a good graphics development environment.
 ### Description
 The Screen Designer tool provides an exact representation of the graphical design, eliminating the Tweak/Generate/Build/Load/Run iterative cycle needed when the physical display was the only way to see the design.
-It has the best multi-language font and string support of any available graphics suite. It is essential in today’s world-wide market that adding localization features be straight forward and quick. Strings are stored as an array of pointers to a glyph look up table rather than an array of glyphs, greatly reducing the cost of multi-language support using non-ASCII encoded fonts, such as necessary to support Chinese or other languages with non-Roman alphabets.
+It has the best multi-language font and string support of any available graphics suite. It is essential in todayâ€™s world-wide market that adding localization features be straight forward and quick. Strings are stored as an array of pointers to a glyph look up table rather than an array of glyphs, greatly reducing the cost of multi-language support using non-ASCII encoded fonts, such as necessary to support Chinese or other languages with non-Roman alphabets.
 A full set of internal tools is provided to manage all the assets needed to build a GUI, including fonts, strings, and images. Images can be imported into the application in one format and stored in an alternate format. Images can be compressed to trade off smaller memory footprint for more image processing.
 The memory footprint of all assets can be optimized using the Memory Configuration tool. For example, this tool enables applying image compression or format translation to the image assets that use up the most memory. The Heap Estimator tool estimates heap usage for all the widgets and image decoders used the application, thereby minimizing wasted memory from a heap allocation that is too big.
-Support for multiple graphics layers and double buffering is built-in to the tool suite and can be enabled using a few mouse clicks. Animation using “sprites” is easily accomplished using double buffering. Video is also supported. Support for both on-chip and off-chip display drivers is provided.
-It supports color encoding schemes from 8 bits per pixel using an 8-bit global look up table (LUT) to 32 bits per pixel (32-bit RGBA (Red/Green/Blue/Alpha Blending)). Using the global LUT replaces every pixel color value in frame buffers and images with just one byte that addresses a location in the global palette look up table. The Global Palette tool optimizes LUT values based on the images and color schemes used in the design to minimize “posterization”. Using the Global Palette LUT allows double buffering on small memory devices, thereby greatly improving graphics performance.
-Multiple widget Color Schemes are supporting, allowing easy and low overhead customization of the GUI’s look.
+Support for multiple graphics layers and double buffering is built-in to the tool suite and can be enabled using a few mouse clicks. Animation using â€œspritesâ€ is easily accomplished using double buffering. Video is also supported. Support for both on-chip and off-chip display drivers is provided.
+It supports color encoding schemes from 8 bits per pixel using an 8-bit global look up table (LUT) to 32 bits per pixel (32-bit RGBA (Red/Green/Blue/Alpha Blending)). Using the global LUT replaces every pixel color value in frame buffers and images with just one byte that addresses a location in the global palette look up table. The Global Palette tool optimizes LUT values based on the images and color schemes used in the design to minimize â€œposterizationâ€. Using the Global Palette LUT allows double buffering on small memory devices, thereby greatly improving graphics performance.
+Multiple widget Color Schemes are supporting, allowing easy and low overhead customization of the GUIâ€™s look.
 Critical to building an effective GUI is managing application events, such as touches or swipes. The Event Manager tool supports events within the graphics stack and between the graphics stack and the application layer. In many cases, especially for events from one graphics widget to another, the Event Manager tool eliminates the need to write any code. In most other cases an event code template is built by the Event Manager that can be customized to fully implement the required GUI behavior.
 MPLAB Harmony Graphics provides a full set of graphical design elements (aka Widgets):
 
@@ -141,21 +141,21 @@ MPLAB Harmony Graphics provides a full set of graphical design elements (aka Wid
 |Window |A container widget like the Panel but has the customizable title bar.||
 
 ### It's Fast
-It’s fast to market, minimizing development time. It produces very fast graphics on processors.
+Itâ€™s fast to market, minimizing development time. It produces very fast graphics on processors.
 ### Description
 It produces fast graphics on target (PIC32 or SAM) processors, minimizing the processor resources and processing bandwidth dedicated to graphics. This provides smaller footprint designs and lowers BOM costs.
 Unlike 3rd party graphics tools, it is deeply embedded and tightly coupled with the existing development tools (MPLAB X, Harmony, MPLAB Harmony Configurator).
 With 3rd party tools each step in the graphics development is outside of the development environment (e.g. MPLAB X) and the code must be assembled manually:
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20%203rd%20Party%20Design%20Flow.png)
+![Microchip Technology](images/GFX_OVR%20%203rd%20Party%20Design%20Flow.png)
 
 This process takes more time and is subject to user error because of the manual assembly of all the code developed by the tools outside of MPLAB X. Typically, the development of a graphical user interface (GUI) is a highly iterative process, requiring many loops through the process shown above before converging to the final GUI design. The faster the loop time of each iteration the faster the final design.
 All MPLAB Harmony Graphics tools are tightly integrated into the MPLAB X/Harmony/MPLAB Harmony Configurator tool suite. The only place for manual software changes is in the application code of the project, everything else is automated and free from user error:
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Harmony%20Design%20Flow.png)
+![Microchip Technology](images/GFX_OVR%20Harmony%20Design%20Flow.png)
 
-The Aria Graphics Library is optimized to exploit MPLAB Harmony Graphics capabilities. It’s not a one-design-fits-all processors library, it is focused solely on PIC32 or SAM. Thus, it can take full advantage of PIC32 or SAM features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller when these features are available in the target processor.
-The available graphics application examples provide optimized graphics designs that wring the maximum graphics performance out of each target processor. Advanced Topics in the documentation discuss additional performance-enhancing techniques, such as “Draw Pipeline Options” and “Improving Touch Performance with Phantom Buttons”.
+The Aria Graphics Library is optimized to exploit MPLAB Harmony Graphics capabilities. Itâ€™s not a one-design-fits-all processors library, it is focused solely on PIC32 or SAM. Thus, it can take full advantage of PIC32 or SAM features, such as the 2D Graphics Processing Unit (2D GPU) and built-in display controller when these features are available in the target processor.
+The available graphics application examples provide optimized graphics designs that wring the maximum graphics performance out of each target processor. Advanced Topics in the documentation discuss additional performance-enhancing techniques, such as â€œDraw Pipeline Optionsâ€ and â€œImproving Touch Performance with Phantom Buttonsâ€.
 
 ### It's Free
 No up front development costs or royalties!
@@ -167,37 +167,37 @@ A brief description of how MPLAB Harmony Graphics works.
 ### Description
 Conceptually, MPLAB Harmony graphics can be partitioned into two parts: the development architecture and the application code architecture:
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
+![Microchip Technology](images/GFX_OVR%20PIC32%20Graphics%20Architecture.png)
 
 During graphics development the MPLAB Harmony Graphics Composer (MHGC) suite is launched from the MPLAB Harmony
-Configurator (MHC). MHC supports the basic setup of the application’s code, including system clock setup, selection and configuration of drivers, and display setup (displays and display drivers). MHGC supports the design of the application’s graphics, including asset (fonts, strings, images) management. The setup of color schemes and widgets is supported by MHGC.
+Configurator (MHC). MHC supports the basic setup of the applicationâ€™s code, including system clock setup, selection and configuration of drivers, and display setup (displays and display drivers). MHGC supports the design of the applicationâ€™s graphics, including asset (fonts, strings, images) management. The setup of color schemes and widgets is supported by MHGC.
 The MPLAB Harmony Graphics Composer (MHGC) supports designing a graphical user interface (GUI) using a graphical drag
 and drop interface in the Screen Designer tool. MHGC configures all the code needed to initialize, configure, and manage an Aria library context. Then MHC can generate the code.
 MHGC tools include:
-* WYSIWYG GUI editor – Enables drag and drop capability to visualize the design.
-* Tree Manager – Enables the user to select the drawing priority and establish parent / child relationships so that objects (widgets)
+* WYSIWYG GUI editor â€“ Enables drag and drop capability to visualize the design.
+* Tree Manager â€“ Enables the user to select the drawing priority and establish parent / child relationships so that objects (widgets)
 * can be grouped as desired.
-* Event Manager – Enables the user to customize the experience of touch and logical (application) events and to interact with
+* Event Manager â€“ Enables the user to customize the experience of touch and logical (application) events and to interact with
 * graphical attributes.
-* String and Font Managers – Used to input strings in multiple languages for potential reuse, and optimization of fonts and memory
+* String and Font Managers â€“ Used to input strings in multiple languages for potential reuse, and optimization of fonts and memory
 * requirements.
 * Image Manager - Enabling palette, compression, format changes, and editing of images without external tools.
-* Resource Manager – Tabulated totals of memory usage for images, fonts and other elements used within the graphics design. These can be used to optimize a specific design to fit within a given device’s Flash memory.
+* Resource Manager â€“ Tabulated totals of memory usage for images, fonts and other elements used within the graphics design. These can be used to optimize a specific design to fit within a given deviceâ€™s Flash memory.
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20App%20Code%20Architecture.png)
+![Microchip Technology](images/GFX_OVR%20App%20Code%20Architecture.png)
 
-Aria User Interface Library – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of “Widgets” or user interface elements. These consist of things like buttons, check-boxes, images, etc. This library also handles user interaction events for things like touch actions.
+Aria User Interface Library â€“ This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of â€œWidgetsâ€ or user interface elements. These consist of things like buttons, check-boxes, images, etc. This library also handles user interaction events for things like touch actions.
 For more information, see MPLAB Harmony Graphics Composer Suite > Aria User Interface Library.
-Graphics Utilities Library – This library is primarily responsible for managing and decoding assets such as images, fonts, and strings. It provides the means for interacting with asset data, complex data decoding, data decompression, and string asset look-up. It also abstractly handles accessing external memory sources during asset decoding.
-Hardware Abstraction Layer (HAL) – Provides a standard software interface between the Aria User Interface Library (or a future 3rd Party Graphics Library) and graphics hardware (Display Driver and Graphics Processing Unit (GPU)). The HAL supports graphics buffer management, the graphics render pipeline, and graphics primitive algorithms.
+Graphics Utilities Library â€“ This library is primarily responsible for managing and decoding assets such as images, fonts, and strings. It provides the means for interacting with asset data, complex data decoding, data decompression, and string asset look-up. It also abstractly handles accessing external memory sources during asset decoding.
+Hardware Abstraction Layer (HAL) â€“ Provides a standard software interface between the Aria User Interface Library (or a future 3rd Party Graphics Library) and graphics hardware (Display Driver and Graphics Processing Unit (GPU)). The HAL supports graphics buffer management, the graphics render pipeline, and graphics primitive algorithms.
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20Aria%20Lib%20vs%203rd%20Party%20for%20HAL.png)
+![Microchip Technology](images/GFX_OVR%20Aria%20Lib%20vs%203rd%20Party%20for%20HAL.png)
 
 The HAL supports a seamless integration of a Graphics Processing Unit (GPU) by via a standardized application interface that can switch between using a GPU for a hardware implementation of graphics primitives and a software implementation of the same primitives.
 For more information, see MPLAB Harmony Graphics Composer Suite >Hardware Abstraction Layer (HAL).
-Third Party Graphics Library (Future Upgrade) – The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The third-party library has access to the Hardware Abstraction Layer (HAL), which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
-Touch Driver – Supports capacitive or resistive touch interface on the display.
-Graphics Controller Driver – Software that talks directly to hardware. Multiple drivers for internal, external and no-controller options are available. These can be customized with the new Display Manager interface. No other software in the stack should have hardware access.
+Third Party Graphics Library (Future Upgrade) â€“ The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The third-party library has access to the Hardware Abstraction Layer (HAL), which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
+Touch Driver â€“ Supports capacitive or resistive touch interface on the display.
+Graphics Controller Driver â€“ Software that talks directly to hardware. Multiple drivers for internal, external and no-controller options are available. These can be customized with the new Display Manager interface. No other software in the stack should have hardware access.
 Graphics Accelerator Driver- Software that interfaces with graphics accelerator hardware. (If available.)
 
 ### Example Graphics Projects
@@ -206,28 +206,28 @@ Example projects showing MPLAB Harmony Graphics in action.
 The aria_benchmark Demonstration
 This application presents frame update rate metrics on the various rendering operations in the Harmony graphics library.
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_benchmark%20screen.png)
+![Microchip Technology](images/GFX_OVR%20aria_benchmark%20screen.png)
 
 The aria_showcase Demonstration
 This demonstration provides a subset of capabilities offered by the Aria Graphics Library using Low-Cost Controllerless (LCC)
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_showcase%20screen.png)
+![Microchip Technology](images/GFX_OVR%20aria_showcase%20screen.png)
 
 The aria_showcase_reloaded Demonstration
-This application showcases the circular and graphing widgets – arc, circular slider, circular gauge, pie chart, bar graph, line graph.
+This application showcases the circular and graphing widgets â€“ arc, circular slider, circular gauge, pie chart, bar graph, line graph.
 These widgets are available and ready-to-use using the Harmony Graphics Composer suite.
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_showcase_reloaded%20screen.png)
+![Microchip Technology](images/GFX_OVR%20aria_showcase_reloaded%20screen.png)
 
 The aria_quickstart Demonstration
 This demonstration provides a touch-enabled starting point for Aria Graphics development.
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_quickstart%20screen.png)
+![Microchip Technology](images/GFX_OVR%20aria_quickstart%20screen.png)
 
 The aria_weather_forecast Demonstration
 This demonstration provides a practical single-layered single-buffered application using the Aria User Interface Library.
 
-![](https://github.com/automaate/GFX_sandbox/blob/master/images/GFX_OVR%20aria_weather_forecast%20screen.png)
+![Microchip Technology](images/GFX_OVR%20aria_weather_forecast%20screen.png)
 
 ### Next Steps
 Recommendations for what to do next.
