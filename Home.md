@@ -96,9 +96,9 @@ Why use MPLAB Harmony Graphics?
 Here are the prime reasons in using the MPLAB Harmony Graphics solution:
 * It’s Good
 * It’s Fast
-* It’s Free.
+* It’s Free
 ### It's Good
-MPLAB Harmony Graphics is a good graphics development environment.
+MPLAB Harmony Graphics Composer is a good graphics development environment.
 ### Description
 The Screen Designer tool provides an exact representation of the graphical design, eliminating the Tweak/Generate/Build/Load/Run iterative cycle needed when the physical display was the only way to see the design.
 It has the best multi-language font and string support of any available graphics suite. It is essential in today’s world-wide market that adding localization features be straight forward and quick. Strings are stored as an array of pointers to a glyph look up table rather than an array of glyphs, greatly reducing the cost of multi-language support using non-ASCII encoded fonts, such as necessary to support Chinese or other languages with non-Roman alphabets.
@@ -108,7 +108,7 @@ Support for multiple graphics layers and double buffering is built-in to the too
 It supports color encoding schemes from 8 bits per pixel using an 8-bit global look up table (LUT) to 32 bits per pixel (32-bit RGBA (Red/Green/Blue/Alpha Blending)). Using the global LUT replaces every pixel color value in frame buffers and images with just one byte that addresses a location in the global palette look up table. The Global Palette tool optimizes LUT values based on the images and color schemes used in the design to minimize “posterization”. Using the Global Palette LUT allows double buffering on small memory devices, thereby greatly improving graphics performance.
 Multiple widget Color Schemes are supporting, allowing easy and low overhead customization of the GUI’s look.
 Critical to building an effective GUI is managing application events, such as touches or swipes. The Event Manager tool supports events within the graphics stack and between the graphics stack and the application layer. In many cases, especially for events from one graphics widget to another, the Event Manager tool eliminates the need to write any code. In most other cases an event code template is built by the Event Manager that can be customized to fully implement the required GUI behavior.
-MPLAB Harmony Graphics provides a full set of graphical design elements (aka Widgets):
+MPLAB Harmony Graphics Library provides a full set of graphical design elements (aka Widgets):
 
 | Widget  | Description | Application Example |
 | ------------- | ------------- |------------- |
@@ -146,7 +146,7 @@ MPLAB Harmony Graphics provides a full set of graphical design elements (aka Wid
 ### It's Fast
 It’s fast to market, minimizing development time. It produces very fast graphics on processors.
 ### Description
-It produces fast graphics on target (PIC32 or SAM) processors, minimizing the processor resources and processing bandwidth dedicated to graphics. This provides smaller footprint designs and lowers BOM costs.
+The Harmony Graphics Composer produces fast graphics on target (PIC32 or SAM) processors, minimizing the processor resources and processing bandwidth dedicated to graphics. This is further enabled through our line up of application examples, and our quick-start guides.  The guides walk through step by step methods to get basic elements of graphics (image, text and widgets) up on the embedded display in a minimum amount of time.  
 Unlike 3rd party graphics tools, it is deeply embedded and tightly coupled with the existing development tools (MPLAB X, Harmony, MPLAB Harmony Configurator).
 With 3rd party tools each step in the graphics development is outside of the development environment (e.g. MPLAB X) and the code must be assembled manually:
 
