@@ -1,5 +1,5 @@
-## Creating New Graphics Applications
-Covers the basic steps to create a graphics-enabled application from scratch, starting with a blank MPLAB project and finishing with a graphics application equivalent to aria_quickstart.
+
+This topic describes the basic steps to create a graphics-enabled application from scratch, starting with a blank MPLAB project and finishing with a graphics application equivalent to aria_quickstart.
 ### Description
 This tutorial provides information on how to create a new touch input-enabled graphics project using the MPLAB Harmony
 Graphics Composer (MHGC). The following hardware setups are supported:
