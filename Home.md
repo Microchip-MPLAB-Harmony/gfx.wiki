@@ -2,7 +2,7 @@
 This topic provides a brief overview of graphics and MPLAB Harmony support for graphics.
 ***
 ### Description
-This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony 3 Graphics.
+This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the [MPLAB Harmony 3](https://www.microchip.com/mplab/mplab-harmony) Graphics.
 
 ![Microchip Technology](images/Important%20Star.png)
 **Important!**
