@@ -5,6 +5,8 @@ Description
 Demo Mode is a feature in the MPLAB Harmony Graphics Library that enables an application to automatically replay touch input events after a specified period of idle time. This feature is useful for the application to automatically show simulated user activity, and show various screens and widgets without user input.
 Demo Mode is enabled by clicking on the Aria Graphic Library component in MHC's Project Graph. Then under the component's Configuration Options panel, select "Enable Demo Mode?": 
 
+![Microchip Technology](images/QSG%20Enabling%20Demo%20Mode.png)
+
 The following table lists the Demo Mode options and their functions: 
 
 | MHC Option| Function|
@@ -19,6 +21,9 @@ The Demo Mode feature can record input touch events, or load a default (programm
 To configure Demo Mode to record touch events, select the Record Input Events option in Demo Mode in MHC. This will start capturing touch input events by recording the event type and the interval between events. Intervals will be a multiple of the Record Tick Period time. The first touch event should occur before the Idle Timeout period lapses; otherwise, it will stop recording and use a default list of events, if available.
 To program a default list of touch events, go to LibAria_LoadDefaultEvents(void) in libaria_demo_mode.c and call LibAria_DemoModeAddInputEvents with the desired touch parameters. This list of touch events will be loaded when Demo Mode starts.
 The following figure shows the Demo Mode states and the actions in each state. 
+
+
+![Microchip Technology](images/QSP%20Dem%20Mode%20Diagram.png)
 
 The following table lists and describes each state:
 
