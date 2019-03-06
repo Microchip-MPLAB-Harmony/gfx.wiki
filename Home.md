@@ -6,7 +6,7 @@ This distribution package contains a variety of graphics-related firmware projec
 
 ![Microchip Technology](images/Important%20Star.png)
 **Important!**
-The [gfx repository](https://github.com/Microchip-MPLAB-Harmony/gfx) repository contains the files for MPLAB Harmony Graphics quickstart applications, drivers, tools, libraries and templates. These features include our fully featured graphics editor "Graphics Composer" and the integrated graphics library "Aria".  The [gfx_apps repository](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) contains the full support set of highly integrated graphics applications.
+The [gfx repository](https://github.com/Microchip-MPLAB-Harmony/gfx) repository contains the files for MPLAB Harmony Graphics quickstart applications, drivers, tools, libraries and templates. These features include our fully featured graphics editor "Graphics Composer" and the integrated graphics library "Aria".  The [gfx_apps repository](https://github.com/Microchip-MPLAB-Harmony/gfx_apps) contains the more extensive set of highly integrated graphics applications.
 
 Due to distribution streamlining, the MPLAB Harmony Graphics applications are split betweeen two repositories.
 Quickstart applications, such as [aria_quickstart](https://bitbucket.microchip.com/projects/MH3/repos/gfx/browse/apps/aria_quickstart/firmware), can be found under the **apps folder** in Harmony **gfx** repository.
