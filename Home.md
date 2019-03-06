@@ -54,8 +54,7 @@ Examples of color models are:
 * **RGB 565** (16 bpp, Red: 5 bits, Green: 6 bits, Blue: 5 bits)
 * **RGBA 8888** (32 bpp, Red: 8 bits, Green 8 bits, Blue: 8 bits, Alpha: 8 Bits)
 * **Graphics Controller**: The peripheral of a processor or separate device responsible for driving the pixel data to the display.
-* **Frame Buffer**: The block of memory that stores the pixel data to be transferred to the screen. A Frame Buffer can be thought of
-* as a copy of the display’s pixel values.
+* **Frame Buffer**: The block of memory that stores the pixel data to be transferred to the screen. A Frame Buffer can be thought of as a copy of the display’s pixel values.
 * **Graphics Processor**: A dedicated hardware within the microcontroller designed to accelerate updating the frame buffer for primitives such as lines and rectangles and for bit block transfers (blits).
 
 Here is an example Display Hardware Block Diagram:
