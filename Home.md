@@ -2,7 +2,7 @@
 This topic provides a brief overview of graphics and MPLAB Harmony support for graphics.
 ***
 ### Description
-This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony Graphics.
+This distribution package contains a variety of graphics-related firmware projects that demonstrate the capabilities of the MPLAB Harmony 3 Graphics.
 
 ![Microchip Technology](images/Important%20Star.png)
 **Important!**
@@ -10,11 +10,11 @@ The [gfx repository](https://github.com/Microchip-MPLAB-Harmony/gfx) repository 
 
 Due to distribution streamlining, the MPLAB Harmony Graphics applications are split betweeen two repositories.
 Quickstart applications, such as [aria_quickstart](https://bitbucket.microchip.com/projects/MH3/repos/gfx/browse/apps/aria_quickstart/firmware), can be found under the **apps folder** in Harmony **gfx** repository.
-Highly integrated graphics applications reside under the **apps folder** the Harmony **gfx_apps** repository.
-Although each application can run standalone from within their respective repository, the use of MPLAB Harmony
+Highly integrated graphics applications reside under the **apps folder** of the Harmony **gfx_apps** repository.
+Although each application can run stand-alone from within their respective repository, the use of MPLAB Harmony
 Configurator and its code regeneration feature require the presence of other Harmony repositories.
 For information on Harmony repository dependencies, please refer to the Software Requirements section of
-Graphics Release Notes.
+[Graphics Release Notes](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc).
 
 
 ## Graphics Basics
