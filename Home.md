@@ -11,6 +11,9 @@ The [gfx repository](https://github.com/Microchip-MPLAB-Harmony/gfx) repository 
 Due to distribution streamlining, the MPLAB Harmony Graphics applications are split betweeen two repositories.
 Quickstart applications, such as [aria_quickstart](https://bitbucket.microchip.com/projects/MH3/repos/gfx/browse/apps/aria_quickstart/firmware), can be found under the **apps folder** in Harmony **gfx** repository.
 Highly integrated graphics applications reside under the **apps folder** of the Harmony **gfx_apps** repository.
+
+Each application example details the requirements, block diagram, hardware utilization and operation instructions in our [help_harmony guide](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc). Often these integrate various technologies including interface methods (external controller, controllerless, integrated controls), ports (parallel or SPI serial), displays (small OLED to WVGA+), and other features like external memory assets and RTOS. Most applications have more than one processor family and hardware configuration example.
+
 Although each application can run stand-alone from within their respective repository, the use of MPLAB Harmony
 Configurator and its code regeneration feature require the presence of other Harmony repositories.
 For information on Harmony repository dependencies, please refer to the Software Requirements section of
