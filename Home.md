@@ -191,12 +191,9 @@ and drop interface in the Screen Designer tool. MHGC configures all the code nee
 
 MHGC tools include:
 * WYSIWYG GUI editor – Enables drag and drop capability to visualize the design.
-* Tree Manager – Enables the user to select the drawing priority and establish parent / child relationships so that objects (widgets)
-* can be grouped as desired.
-* Event Manager – Enables the user to customize the experience of touch and logical (application) events and to interact with
-* graphical attributes.
-* String and Font Managers – Used to input strings in multiple languages for potential reuse, and optimization of fonts and memory
-* requirements.
+* Tree Manager – Enables the user to select the drawing priority and establish parent / child relationships so that objects (widgets) can be grouped as desired.
+* Event Manager – Enables the user to customize the experience of touch and logical (application) events and to interact with graphical attributes.
+* String and Font Managers – Used to input strings in multiple languages for potential reuse, and optimization of fonts and memory requirements.
 * Image Manager - Enabling palette, compression, format changes, and editing of images without external tools.
 * Resource Manager – Tabulated totals of memory usage for images, fonts and other elements used within the graphics design. These can be used to optimize a specific design to fit within a given device’s Flash memory.
 
