@@ -23,7 +23,7 @@ To program a default list of touch events, go to LibAria_LoadDefaultEvents(void)
 The following figure shows the Demo Mode states and the actions in each state. 
 
 
-![Microchip Technology](images/QSP%20Dem%20Mode%20Diagram.png)
+![Microchip Technology](images/QSP%20Demo%20Mode%20Diagram.png)
 
 The following table lists and describes each state:
 
