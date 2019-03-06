@@ -1,8 +1,6 @@
-## Enabling Demo Mode in a MPLAB Harmony Graphics Application
 
-
-Summary
 This section provides a step-by-step guide on how to enable Demo Mode in a MPLAB Harmony Graphics Application.
+
 Description
 Demo Mode is a feature in the MPLAB Harmony Graphics Library that enables an application to automatically replay touch input events after a specified period of idle time. This feature is useful for the application to automatically show simulated user activity, and show various screens and widgets without user input.
 Demo Mode is enabled by clicking on the Aria Graphic Library component in MHC's Project Graph. Then under the component's Configuration Options panel, select "Enable Demo Mode?": 
