@@ -39,7 +39,7 @@ Examples of Widgets in MPLAB Harmony Graphics are:
 
 * **Font**: A set of type or characters of one style and size, for example:
 
-![Microchip Technology](images/gfx_ovr%20font%20examples.png
+![Microchip Technology](images/gfx_ovr%20font%20examples.png)
 
 * **Glyph**: A pixel representation of an individual character in a given typeface, such as Times New Roman or Arial. On a computer a Font is a digital collection of glyphs for a given typeface.
 * **BLIT**: Bit Block Transfer, a data operation that combines two or more bitmaps using Boolean functions. An example BLIT would be to add an animated object (sprite) on top of a background image while ignoring the background (black) pixels in the sprite’s bitmap.
