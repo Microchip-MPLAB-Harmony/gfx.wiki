@@ -133,7 +133,7 @@ MPLAB Harmony Graphics Library provides a full set of graphical design elements 
 |Image Plus| An improved Image widget. The image can be resized (aspect ratio lock is optional). The widget can be set to accept two-finger touch input.||
 |Image Sequence| A special widget that allows image display on screen to be scheduled and sequenced using a timer.|aria_showcase|
 |Key Pad |A key entry widget that can be designed for the number of entries divided as specified number of rows and column entries. The widget has a key click event that can be customized. |aria_showcase|
-|Label |The name says it all. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
+|Label | A widget that displays text in using a specified font. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
 |Line| The widget is a line of pixels between between two points. | |
 |Line Graph|A graphing widget that shows data in categories using points and lines. |aria_showcase_reloaded aria_weather_forecast|
 |List Wheel|Allows multiple radial selections that were usually touch-based selections and browsing. |aria_showcase|
@@ -146,7 +146,7 @@ MPLAB Harmony Graphics Library provides a full set of graphical design elements 
 |Rectangle|The name says it all.||
 |Scroll Bar| Intended to be used with another relevant widget such as the List Wheel to scroll up and down. It has a callback each time the value is changed. The callback allows users to trigger actions to be handled on the scroll value change event.||
 |Slider |Can change values with an external input such as touch. Event callbacks on value change are also available through the Properties Editor.|aria_showcase|
-|Text Field|Text input can be accepted into the text field from an external input or from a widget such as  keypad.|aria_showcase|
+|Text Field| A widget that accepts text input from the keypad widget.|aria_showcase|
 |Touch Test| Allows tracking of touch inputs. Each new touch input is added to the list of displayed touch coordinates.| aria_showcase|
 |Window |A container widget like the Panel but has the customizable title bar.||
 
