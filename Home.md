@@ -134,14 +134,14 @@ MPLAB Harmony Graphics Library provides a full set of graphical design elements 
 |Image Sequence| A special widget that allows image display on screen to be scheduled and sequenced using a timer.|aria_showcase|
 |Key Pad |A key entry widget that can be designed for the number of entries divided as specified number of rows and column entries. The widget has a key click event that can be customized. |aria_showcase|
 |Label |The name says it all. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
-|Line|A text display widget. A Text Field widget should be used instead when user input is needed. ||
+|Line| The widget is a line of pixels between between two points. | |
 |Line Graph|A graphing widget that shows data in categories using points and lines. |aria_showcase_reloaded aria_weather_forecast|
 |List Wheel|Allows multiple radial selections that were usually touch-based selections and browsing. |aria_showcase|
 |List| Allows making lists of text and image items. The list contents, number of items, and the sequence can be managed through its properties.||
 |Panel| A container widget that is a simpler alternative to DrawSurface as it does not have the DrawSurface callback feature.|aria_benchmark aria_showcase|
 |Pie Chart| A graphing widget that shows data entries as sectors in a circle. |aria_showcase_reloaded|
 |Progress Bar| Displays the progress pointer for an event being monitored through the "Value Changed" event in the Properties Editor.||
-|Radial Menu| A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
+|Radial Menu| ||
 |Radio Button| A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
 |Rectangle|The name says it all.||
 |Scroll Bar| Intended to be used with another relevant widget such as the List Wheel to scroll up and down. It has a callback each time the value is changed. The callback allows users to trigger actions to be handled on the scroll value change event.||
