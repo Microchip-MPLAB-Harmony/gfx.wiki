@@ -1,5 +1,5 @@
 
-This topic provides a step-by-step guide to adding simple events to the Aria Quickstart demonstration project.
+This topic provides a step-by-step guide to adding simple event. For this guide we will use the Aria Quickstart demonstration project.
 
 Description
 This Quick Start tutorial shows how to add a simple event to the Aria Quickstart demonstration’s button. For details on how to load, build, program, and run this project, see MPLAB Harmony Graphics Library Help > Graphics Demonstrations > Demonstrations > aria_quickstart.
