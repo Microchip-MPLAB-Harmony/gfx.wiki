@@ -62,7 +62,7 @@ Here is an example Display Hardware Block Diagram:
 ## Why Graphics?
 A brief discussion of why graphics has become increasing important to modern embedded systems.
 ### Description
-The arrival of smartphones, with feature-rich graphics, easy-to-use touch interface, and an intuitive interface has changed user expectations for all manner of products, from coffee makers to industrial control panels. Users expect an intuitive self-explanatory touch-enabled user interface with rich colors and crisp industrial design esthetics even in the simplest of products. Simple gestures like swiping and the pinch zoom are all part of the touch interactivity lexicon. When compared to as recent as a decade ago, modern embedded graphics is on another level of sophistication.
+The arrival of smartphones, with feature-rich graphics, easy-to-use touch interface, and an intuitive interface has changed user expectations for all manner of products, from coffee makers to industrial control panels. Users expect an intuitive self-explanatory touch-enabled user interface with rich colors and crisp industrial design aesthetic even in the simplest of products. Simple gestures like swiping and the pinch zoom are all part of the touch interactivity lexicon. When compared to as recent as a decade ago, modern embedded graphics is on another level of sophistication.
 
 To standout in a crowded market, adding graphics to a full-color display with touch has become a necessity.
 Every Graphical User Interface (GUI) involves some combination of three elements: images, text and geometric shapes. The use of fonts allows customization of text. Image formats such as JPEG or PNG may be used in-lieu of raw uncompressed pixels images, depending on the demands of the application. The capability to draw simple geometric shapes like circles and rectangles by the graphics library trades CPU cycles for storage and memory space.
@@ -199,24 +199,22 @@ MHGC tools include:
 
 ![Microchip Technology](images/GFX_OVR%20App%20Code%20Architecture.png)
 
-Aria User Interface Library – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of “Widgets” or user interface elements. These consist of things like buttons, check-boxes, images, etc. This library also handles user interaction events for things like touch actions.
+**Aria User Interface Library** – This library provides the capability for interface generation, management, and interaction. It provides the building blocks for constructing a user interface in the form of “Widgets” or user interface elements. These consist of things like buttons, check-boxes, images, etc. This library also handles user interaction events for things like touch actions.
 
-For more information, see MPLAB Harmony Graphics Composer Suite > Aria User Interface Library.
-Graphics Utilities Library – This library is primarily responsible for managing and decoding assets such as images, fonts, and strings. It provides the means for interacting with asset data, complex data decoding, data decompression, and string asset look-up. It also abstractly handles accessing external memory sources during asset decoding.
+**Graphics Utilities Library** – This library is primarily responsible for managing and decoding assets such as images, fonts, and strings. It provides the means for interacting with asset data, complex data decoding, data decompression, and string asset look-up. It also abstractly handles accessing external memory sources during asset decoding.
 
-Hardware Abstraction Layer (HAL) – Provides a standard software interface between the Aria User Interface Library (or a future 3rd Party Graphics Library) and graphics hardware (Display Driver and Graphics Processing Unit (GPU)). The HAL supports graphics buffer management, the graphics render pipeline, and graphics primitive algorithms.
+**Hardware Abstraction Layer (HAL)** – Provides a standard software interface between the Aria User Interface Library (or a future 3rd Party Graphics Library) and graphics hardware (Display Driver and Graphics Processing Unit (GPU)). The HAL supports graphics buffer management, the graphics render pipeline, and graphics primitive algorithms.
 
 ![Microchip Technology](images/GFX_OVR%20Aria%20Lib%20vs%203rd%20Party%20for%20HAL.png)
 
 The HAL supports a seamless integration of a Graphics Processing Unit (GPU) by via a standardized application interface that can switch between using a GPU for a hardware implementation of graphics primitives and a software implementation of the same primitives.
 
-For more information, see MPLAB Harmony Graphics Composer Suite >Hardware Abstraction Layer (HAL).
-Third Party Graphics Library (Future Upgrade) – The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The third-party library has access to the Hardware Abstraction Layer (HAL), which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
+**Third Party Graphics Library** (Future Upgrade) – The third-party library can be used with the Harmony framework to perform the graphics operations if desired by the user. The third-party library has access to the Hardware Abstraction Layer (HAL), which has been configured to supply the frame buffer to be filled in by the third-party graphics library.
 Touch Driver – Supports capacitive or resistive touch interface on the display.
 
-Graphics Controller Driver – Software that talks directly to hardware. Multiple drivers for internal, external and no-controller options are available. These can be customized with the new Display Manager interface. No other software in the stack should have hardware access.
+**Graphics Controller Driver** – Software that talks directly to hardware. Multiple drivers for internal, external and no-controller options are available. These can be customized with the new Display Manager interface. No other software in the stack should have hardware access.
 
-Graphics Accelerator Driver- Software that interfaces with graphics accelerator hardware. (If available.)
+**Graphics Accelerator Driver**- Software that interfaces with graphics accelerator hardware. (If available.)
 
 ### Example Graphics Projects
 Example projects showing MPLAB Harmony Graphics in action.
@@ -248,9 +246,6 @@ This demonstration provides a practical single-layered single-buffered applicati
 ![Microchip Technology](images/GFX_OVR%20aria_weather_forecast%20screen.png)
 
 ### Next Steps
-Recommendations for what to do next.
-### Description
 Here are some recommendations for what to do next:
-* Learn how to create a Harmony 3 compliant project from scratch. (See MPLAB Harmony Core Help > Creating Your First Project in Harmony)
-* Learn how to create a Harmony 3 compliant graphics project from scratch. (See MPLAB Harmony Graphics Library Help >
-Quick Start Guides > Creating New Graphics Applications)
+
+* Learn how to create a Harmony 3 compliant graphics project from scratch. (See: [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
