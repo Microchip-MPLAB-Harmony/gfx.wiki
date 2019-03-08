@@ -121,33 +121,33 @@ MPLAB Harmony Graphics Library provides a full set of graphical design elements 
 | ------------- | ------------- |------------- |
 | Arc  | A graphical object in the shape of an arc.  | aria_showcase_reloaded|
 | Bar Graph| A graphing widget that shows data in categories using rectangular bars. |aria_showcase_reloaded aria_weather_forecast|
-|Button | A selection box with Checked and Unchecked states, plus associated events. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
-|Check Box|A selection box with Checked and Unchecked states, plus associated events.| aria_showcase_reloaded|
+|Button | A rectangular widget area having pressed or released events. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
+|Check Box|A rectangular widget area having checked and unchecked event states| aria_showcase_reloaded|
 |Circle |A graphical object in the shape of a circle.||
-|Circular Gauge|A circular widget that operates like a gauge, where the hand/needle position indicates a value. |aria_showcase_reloaded|
-|Circular Slider| A circular widget that can change values based on external input like touch.| aria_showcase_reloaded|
+|Circular Gauge|A circular widget that provides a circular gauge. |aria_showcase_reloaded|
+|Circular Slider| A circular widget that provides a circular slider.| aria_showcase_reloaded|
 |Draw Surface|A container with a callback from its paint loop. A Draw Surface lets the application have a chance to make draw calls directly to the HAL during LibAria's paint loop.| |
 |Gradient |A draw window that can be associated with a gradient color scheme. This allows for color variation on the window.|aria_showcase (background)|
-|Group Box| A container with a border and a text title. With respect to functionality, a group box is similar to a window. ||
-|Image| Allows an image to be displayed on screen. | aria_benchmark aria_showcase aria_quickstart  aria_weather_forecast|
-|Image Plus| An improved Image widget. The image can be resized (aspect ratio lock is optional). The widget can be set to accept two-finger touch input.||
-|Image Sequence| A special widget that allows image display on screen to be scheduled and sequenced using a timer.|aria_showcase|
-|Key Pad |A key entry widget that can be designed for the number of entries divided as specified number of rows and column entries. The widget has a key click event that can be customized. |aria_showcase|
-|Label | A widget that displays text in using a specified font. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
-|Line| The widget is a line of pixels between between two points. | |
-|Line Graph|A graphing widget that shows data in categories using points and lines. |aria_showcase_reloaded aria_weather_forecast|
+|Group Box| A container widget with a border and a text title. ||
+|Image| A widget to display an image. | aria_benchmark aria_showcase aria_quickstart  aria_weather_forecast|
+|Image Plus| A widget to display and control image attributes. The widget can be set to accept two-finger touch input.||
+|Image Sequence| A widget to control display sequencing of an image.|aria_showcase|
+|Key Pad |A widget to display rows and columns of Buttons. The widget has a key click event that can be customized. |aria_showcase|
+|Label | A widget to display text. |aria_benchmark aria_showcase aria_quickstart aria_weather_forecast|
+|Line| A widget to display a line between between two points. | |
+|Line Graph|A widget to display a line graph using points and lines. |aria_showcase_reloaded aria_weather_forecast|
 |List Wheel|Allows multiple radial selections that were usually touch-based selections and browsing. |aria_showcase|
-|List| Allows making lists of text and image items. The list contents, number of items, and the sequence can be managed through its properties.||
+|List| A container widget to display a list of other widgets.||
 |Panel| A container widget that is a simpler alternative to DrawSurface as it does not have the DrawSurface callback feature.|aria_benchmark aria_showcase|
 |Pie Chart| A graphing widget that shows data entries as sectors in a circle. |aria_showcase_reloaded|
-|Progress Bar| Displays the progress pointer for an event being monitored through the "Value Changed" event in the Properties Editor.||
-|Radial Menu| ||
-|Radio Button| A set of button widgets grouped together. Only one button in a group can be active. |aria_showcase|
-|Rectangle|The name says it all.||
-|Scroll Bar| Intended to be used with another relevant widget such as the List Wheel to scroll up and down. It has a callback each time the value is changed. The callback allows users to trigger actions to be handled on the scroll value change event.||
-|Slider |Can change values with an external input such as touch. Event callbacks on value change are also available through the Properties Editor.|aria_showcase|
+|Progress Bar| A widget to display progress horizontally or vertically.||
+|Radial Menu| A carousel of image widgets that rotates in an elliptical track simulating three dimensional rotation||
+|Radio Button| A button widget to display checked or unchecked and text. |aria_showcase|
+|Rectangle|A widget to display a rectangle with a filled color.||
+|Scroll Bar| A widget to display a vertical or horizontal scroll area.||
+|Slider |A widget to display a vertical or horizontal slider.|aria_showcase|
 |Text Field| A widget that accepts text input from the keypad widget.|aria_showcase|
-|Touch Test| Allows tracking of touch inputs. Each new touch input is added to the list of displayed touch coordinates.| aria_showcase|
+|Touch Test| A widget that displays tracking of touch inputs.| aria_showcase|
 |Window |A container widget like the Panel but has the customizable title bar.||
 
 ### It's Fast
@@ -190,12 +190,12 @@ The MPLAB Harmony Graphics Composer (MHGC) supports designing a graphical user i
 and drop interface in the Screen Designer tool. MHGC configures all the code needed to initialize, configure, and manage an Aria library context. Then MHC can generate the code.
 
 MHGC tools include:
-* WYSIWYG GUI editor – Enables drag and drop capability to visualize the design.
-* Tree Manager – Enables the user to select the drawing priority and establish parent / child relationships so that objects (widgets) can be grouped as desired.
-* Event Manager – Enables the user to customize the experience of touch and logical (application) events and to interact with graphical attributes.
-* String and Font Managers – Used to input strings in multiple languages for potential reuse, and optimization of fonts and memory requirements.
-* Image Manager - Enabling palette, compression, format changes, and editing of images without external tools.
-* Resource Manager – Tabulated totals of memory usage for images, fonts and other elements used within the graphics design. These can be used to optimize a specific design to fit within a given device’s Flash memory.
+* **WYSIWYG GUI editor** – Enables drag and drop capability to visualize the design.
+* **Tree Manager** – Enables the user to select the drawing priority and establish parent / child relationships so that objects (widgets) can be grouped as desired.
+* **Event Manager** – Enables the user to customize the experience of touch and logical (application) events and to interact with graphical attributes.
+* **String and Font Managers** – Used to input strings in multiple languages for potential reuse, and optimization of fonts and memory requirements.
+* **Image Manager** - Enabling palette, compression, format changes, and editing of images without external tools.
+* **Resource Manager** – Tabulated totals of memory usage for images, fonts and other elements used within the graphics design. These can be used to optimize a specific design to fit within a given device’s Flash memory.
 
 ![Microchip Technology](images/GFX_OVR%20App%20Code%20Architecture.png)
 
