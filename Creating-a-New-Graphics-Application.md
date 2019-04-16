@@ -49,7 +49,7 @@ Select Finish when done.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Harmony%20Launcher%20Example.png)
 
-The select the **Launch **button. When the “Configuration Database Setup” dialog window appears, just select **Launch**:
+The select the **Launch** button. When the “Configuration Database Setup” dialog window appears, just select **Launch**:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Config%20Database%20Setup.png)
 
@@ -66,7 +66,7 @@ Graph
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Choose%20Graphics%20Template.png)
 
-Then answer **Yes **to all the dialogs that follow. The Project Graph should show:
+Then answer **Yes** to all the dialogs that follow. The Project Graph should show:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Initial%20Project%20Graph.png)
 
