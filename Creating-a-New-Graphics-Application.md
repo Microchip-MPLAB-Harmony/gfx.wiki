@@ -161,13 +161,13 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Microchip Technology](images/cnga_color_mode.PNG)
 
-10. For the Memory Size step, accept the default Flash Memory Size and click**NEXT**. It is not recommended to change this setting for this tutorial.
+10. For the Memory Size step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
 11. For the Project Type step, chose the second option to create a new project using a basic template:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
 
-The MHGC window should now show:
+The MHGC window will display the following image:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
