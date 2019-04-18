@@ -65,7 +65,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 * In Projects window, Click **32-bit MPLAB Harmony Project**
 * Click **Next**. 
 
-![Microchip Technology](images/cnga_new_project_dialog.PNG)
+![Microchip Technology](images/cnga_new_project_dialog.png)
 
 ![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
@@ -76,7 +76,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Important](images/Important%20Star.png) The Launch Framework Downloader button is used to download or configure a local framework. Because you have already installed H3, this button click is not required.
 
-![Microchip Technology](images/cnga_new_project_dialog2.PNG)
+![Microchip Technology](images/cnga_new_project_dialog2.png)
 
 3. **Project Settings.**  
 * **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
@@ -84,7 +84,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 * Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
 
-![Microchip Technology](images/cnga_new_project_dialog3.PNG)
+![Microchip Technology](images/cnga_new_project_dialog3.png)
 
 4. **Configuration Settings.** 
 * Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
@@ -95,40 +95,40 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Note](images/Important%20Star.png) The selection of Target Device `ATSAMA5D21` is required for this tutorial.
 
-![Microchip Technology](images/cnga_new_project_dialog4.PNG)
+![Microchip Technology](images/cnga_new_project_dialog4.png)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
-![Microchip Technology](images/cnga_launching_configurator.PNG)
+![Microchip Technology](images/cnga_launching_configurator.png)
 
 5. **Configuration Database Setup.** 
 * Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
 * Deselect all other packages.
 * Click **Launch**.
 
-![Microchip Technology](images/cnga_config_db_setup.PNG)
+![Microchip Technology](images/cnga_config_db_setup.png)
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAP X.
 
-![Microchip Technology](images/cnga_launching_configurator.PNG)
+![Microchip Technology](images/cnga_launching_configurator.png)
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAP X.
 
-![Microchip Technology](images/cnga_project_graph1.PNG)
+![Microchip Technology](images/cnga_project_graph1.png)
 
 6. **Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
 * Double-click **SAM E70 Xplained Ultra BSP** component.
 
-![Microchip Technology](images/cnga_available_components1.PNG)
+![Microchip Technology](images/cnga_available_components1.png)
 
-![Microchip Technology](images/cnga_project_graph2.PNG)
+![Microchip Technology](images/cnga_project_graph2.png)
 
 7. **Available Components Template.** 
 * Expand **Graphics/Templates**. 
 * Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
 
-![Microchip Technology](images/cnga_available_components2.PNG)
+![Microchip Technology](images/cnga_available_components2.png)
 
 * Several dialogs will be displayed during the process. When prompted to:
    * "...activate these components?", select Yes. 
@@ -137,7 +137,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAP X.
 
-![Microchip Technology](images/cnga_project_graph3.PNG)
+![Microchip Technology](images/cnga_project_graph3.png)
 
 8. Launch the **Graphics Composer** from the MHC/Tools Menu:
 
