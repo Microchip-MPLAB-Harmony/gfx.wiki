@@ -36,19 +36,20 @@ The board and display are powered by a Micro B – USB A cable from PC to the �
 ![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Choose%20Project.png)
 
 3. In the New Project dialog window, fill in or select the information needed as follows:
-• Harmony Path - be sure it is pointing to the MPLAB Harmony framework installation.
-• Project Name - Type in MyProject or some other name.
-• For the SAM E70 Xplained Ultra board, select the ATSAME70Q21B as the target device.
+* **Harmony Path** - be sure it is pointing to the MPLAB Harmony framework installation.
+* **Project Name** - Type in MyProject or some other name.
+* For the SAM E70 Xplained Ultra board, select the ATSAME70Q21B as the target device.
 The New Project dialog should show the following:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Name%20and%20Loc.png)
 
 Select Finish when done.
+
 4. In the MPLAB Harmony Launcher dialog window select the Launch Path that corresponds to the Harmony installation to be used. In the example below, both MPLAB X IDE’s default configuration and the project’s path point to the same MPLAB Harmony installation:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Harmony%20Launcher%20Example.png)
 
-The select the Launch button. When the “Configuration Database Setup” dialog window appears, just select Launch:
+The select the **Launch** button. When the “Configuration Database Setup” dialog window appears, just select **Launch**:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Config%20Database%20Setup.png)
 
@@ -65,7 +66,7 @@ Graph
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Choose%20Graphics%20Template.png)
 
-Then answer Yes to all the dialogs that follow. The Project Graph should show:
+Then answer **Yes** to all the dialogs that follow. The Project Graph should show:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Initial%20Project%20Graph.png)
 
@@ -89,8 +90,8 @@ NOTE: The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > G
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 
-8. In the New Project Wizard, for the Color Mode step, select RGB_565 and hit NEXT.
-9. For the Memory Size step, accept the default Flash Memory Size and hit NEXT.
+8. In the New Project Wizard, for the Color Mode step, select RGB_565 and hit **NEXT**.
+9. For the Memory Size step, accept the default Flash Memory Size and hit **NEXT**.
 10. For the Project Type step, chose the second option to create a new project using a basic template:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
@@ -121,13 +122,13 @@ Click Generate:
 
 Now the project’s initial software has been configured.
 
-NOTE: Here is a brief explanation of the different merge strategies that are available:
-* ALL: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
-* USER_ALL: The user will always be prompted with a merge window for all generated files that contain user modifications.
-* USER_RECENT: The user will be prompted with a merge window for all generated files that contain user modifications.
-* OVERWRITE: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
+**NOTE**: Here is a brief explanation of the different merge strategies that are available:
+* **ALL**: The user will be prompted with a merge window for all generated files. This includes files that have no user modifications but are changed because of changes in MHC configuration or component updates. (This choice is always the safest.)
+* **USER_ALL**: The user will always be prompted with a merge window for all generated files that contain user modifications.
+* **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain user modifications.
+* **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
-Right mouse click on the project’s name and bring up the Project Properties dialog
+13. Right mouse click on the project’s name and bring up the Project Properties dialog
 
 
 Right mouse click on the project’s name and bring up the Project Properties dialog:
@@ -145,14 +146,13 @@ If you are using the Embedded Debugger (EDBG) instead:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
-Build and run the project:
+14. Build and run the project:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
-The follow should appear on the display:
+15. The follow should appear on the display:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
 
 Next Steps
-Learn how to add events to the project: MPLAB Harmony Graphics Library Help > Quick Start Guides > Graphics and Touch Quick Start Guides > Adding an Event to the Aria Quickstart Demonstration
-Learn how to use phantom buttons to improve touch performance: MPLAB Harmony Graphics Library Help > MPLAB Harmony Graphics Composer User’s Guide > Advanced Topics > Improved Touch Performance with Phantom Buttons
+* Learn how to add events to the project: [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
