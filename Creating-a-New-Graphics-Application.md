@@ -203,8 +203,8 @@ Now the project’s initial software has been configured.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-* Select the debugger: `ICD 4`) 
-* XC32 compiler `V2.20`. 
+* Under **Hardware Tool**, select `ICD 4`) 
+* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
 * Click OK.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
@@ -213,7 +213,7 @@ If you are using the Embedded Debugger (EDBG):
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
-15. Build and run the project:
+15. Select **Run Main Project**. This button will build, program, and run the application.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
