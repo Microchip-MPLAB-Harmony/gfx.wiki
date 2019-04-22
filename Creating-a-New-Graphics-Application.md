@@ -108,11 +108,11 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Microchip Technology](images/cnga_config_db_setup.png)
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAP X.
+* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
 ![Microchip Technology](images/cnga_launching_configurator.png)
 
-* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAP X.
+* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
 ![Microchip Technology](images/cnga_project_graph1.png)
 
@@ -135,7 +135,7 @@ The image below shows both the EDBG and the ICD4 connection options:
    * "...automatically make these connections?", select Yes. 
    * "...deactivate these components?", select Yes.
 
-* **Project Graph**. The following will be displayed after all components are loaded into MPLAP X.
+* **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
 
 ![Microchip Technology](images/cnga_project_graph3.png)
 
