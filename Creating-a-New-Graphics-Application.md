@@ -70,7 +70,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 ![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
 2. **Framework Selection.** 
-* Set **Framework Path:** to you Harmony v3 root installation directory. This path is not set by default. 
+* Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. 
 * Select **Convert to Relative Path for Configuration**
 * Click **Next**.
 
@@ -79,7 +79,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 ![Microchip Technology](images/cnga_new_project_dialog2.png)
 
 3. **Project Settings.**  
-* **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
+* The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
 * Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
 * Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
 * Click **Next**.
@@ -203,8 +203,8 @@ Now the project’s initial software has been configured.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-* Select the debugger: `ICD 4`) 
-* XC32 compiler `V2.20`. 
+* Under **Hardware Tool**, select `ICD 4`) 
+* Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
 * Click OK.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
@@ -213,7 +213,7 @@ If you are using the Embedded Debugger (EDBG):
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
-15. Build and run the project:
+15. Select **Run Main Project**. This button will build, program, and run the application.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
