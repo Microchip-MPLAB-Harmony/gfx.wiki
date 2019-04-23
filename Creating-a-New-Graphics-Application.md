@@ -108,11 +108,11 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Microchip Technology](images/cnga_config_db_setup.png)
 
-* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAP X.
+* **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
 ![Microchip Technology](images/cnga_launching_configurator.png)
 
-* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAP X.
+* **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
 ![Microchip Technology](images/cnga_project_graph1.png)
 
@@ -135,7 +135,7 @@ The image below shows both the EDBG and the ICD4 connection options:
    * "...automatically make these connections?", select Yes. 
    * "...deactivate these components?", select Yes.
 
-* **Project Graph**. The following will be displayed after all components are loaded into MPLAP X.
+* **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
 
 ![Microchip Technology](images/cnga_project_graph3.png)
 
@@ -159,7 +159,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 * Select RGB_565 
 * Click **NEXT**.
 
-![Microchip Technology](images/cnga_color_mode.PNG)
+![Microchip Technology](images/cnga_color_mode.png)
 
 10. For the Memory Size step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
@@ -177,7 +177,7 @@ The MHGC window will display the following image:
 
 13. Generate the application’s code for the first time. Select the Generate Code button of MHC’s window:
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Generat%20Code.png)
+![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Code.png)
 
 Save the project’s configuration. Enter `sam_e70`.
 
