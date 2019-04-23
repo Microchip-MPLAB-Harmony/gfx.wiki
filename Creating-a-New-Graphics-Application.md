@@ -204,10 +204,6 @@ Now the project’s initial software has been configured.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
 
-If you are using the Embedded Debugger (EDBG): 
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
-
 15. Select **Run Main Project**. This button will build, program, and run the application.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
