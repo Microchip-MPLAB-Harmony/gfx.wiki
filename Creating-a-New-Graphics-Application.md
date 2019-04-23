@@ -7,16 +7,15 @@ This topic describes the basic steps to create a graphics-enabled application fr
 
 The instructions in this tutorial assume that you have already installed following software:
 
-* [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide)
-* [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers)
+* [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide) v5.15 or later
+* [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) v2.20 or later
 * [MPLAB® Harmony 3 Configurator](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 
 The instructions also assume that you have acquired following hardware:
 
-* [SAM E70 Xplained Ultra board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
-* [High-Performance 4.3" WQVGA Display Module](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) 
-* [MPLAB® ICD4 In-Circuit Debugger](https://www.microchip.com/Developmenttools/ProductDetails/DV164045)
-* [ICD4/PICKit Adapter Board](https://www.microchip.com/DevelopmentTools/ProductDetails/AC102015)
+* [SAM E70 Xplained Ultra board (DM320113)](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
+* [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). Note: This display is the same display as included with the MEB 2 (DM320005-5).
+* Standard USB A to micro-B cable.
 
 # Getting Started
 
@@ -30,13 +29,9 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 ## Configure Hardware
 
-SAM E70 Xplained Ultra board configuration depends on which programming option chosen. There are two programming options:
-1.  Programming using the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. 
-2. Programming using the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). 
+SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
 
-The image below shows both the EDBG and the ICD4 connection options:
-
-![](images/QSG%2060%20Seconds%20Final%20Setup.png)
+![](images/cnga_hardware_connection.png)
  
 ### Configure the 4.3” WQVGA Display 
 * Disconnect the ribbon cable that connects the display to the interposer board.
@@ -49,7 +44,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
 
-![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
+![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
 
 ## Run MPLABX
 
@@ -93,7 +88,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 * Select for **Target Device:** drop down, `ATSAME70Q21B`. 
 * Click **Finish**.
 
-![Note](images/Important%20Star.png) The selection of Target Device `ATSAMA5D21` is required for this tutorial.
+![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required for this tutorial.
 
 ![Microchip Technology](images/cnga_new_project_dialog4.png)
 
