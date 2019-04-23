@@ -88,7 +88,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Select for **Target Device:** drop down, `ATSAME70Q21B`. 
 * Click **Finish**.
 
-![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required for this tutorial.
+![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial.
 
 ![Microchip Technology](images/cnga_new_project_dialog4.png)
 
