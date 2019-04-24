@@ -37,7 +37,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 ![](images/cnga_hardware_connection.png)
  
 ### Configure the 4.3” WQVGA Display 
-* Disconnect the ribbon cable that connects the display to the interposer board.
+* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Bottom%20of%20WQVGA%20Display.png)
 
