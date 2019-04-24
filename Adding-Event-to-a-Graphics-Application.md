@@ -50,6 +50,7 @@ When finished, close the String Asset dialog.
 ![Microchip Technology](images/QSG%20Step%2010%20Create%20New%20Action.png)
 
 When the **Action Edit** dialog appears. Enter the name **ButtonPressed** and click **Next**.
+
 10. Now select which widget the ButtonPressed event of ButtonWidget1 affects. This event can affect any of the display's widgets. However, the objective is for the ButtonPressed event to change the text of its own widget. Therefore, select **ButtonWidget1** and click **Next**.
 
 ![Microchip Technology](images/QSG%20Add%20an%20Event%20Step%2011.png)
