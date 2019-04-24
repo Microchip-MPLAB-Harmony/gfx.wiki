@@ -14,7 +14,9 @@ The instructions in this tutorial assume that you have already installed followi
 The instructions also assume that you have acquired following hardware:
 
 * [SAM E70 Xplained Ultra board (DM320113)](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
-* [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). Note: This display is the same display as included with the MEB 2 (DM320005-5).
+* [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+    Note: This display is the same display as included with the MEB 2 (DM320005-5), which can be used for this 
+          application.
 * Standard USB A to micro-B cable.
 
 # Getting Started
