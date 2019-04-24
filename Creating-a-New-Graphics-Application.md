@@ -7,16 +7,18 @@ This topic describes the basic steps to create a graphics-enabled application fr
 
 The instructions in this tutorial assume that you have already installed following software:
 
-* [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide)
-* [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers)
+* [MPLAB® X Integrated Development Environment](https://www.microchip.com/mplab/mplab-x-ide) v5.15 or later
+* [MPLAB® XC32/32++ C Compiler](https://www.microchip.com/mplab/compilers) v2.20 or later
 * [MPLAB® Harmony 3 Configurator](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
 
 The instructions also assume that you have acquired following hardware:
 
-* [SAM E70 Xplained Ultra board](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
-* [High-Performance 4.3" WQVGA Display Module](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4) 
-* [MPLAB® ICD4 In-Circuit Debugger](https://www.microchip.com/Developmenttools/ProductDetails/DV164045)
-* [ICD4/PICKit Adapter Board](https://www.microchip.com/DevelopmentTools/ProductDetails/AC102015)
+* [SAM E70 Xplained Ultra board (DM320113)](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) 
+* [High-Performance 4.3" WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
+    
+    Note: This display is the same display as included with the MEB 2 (DM320005-5), which can be used for this 
+          application.
+* Standard USB A to micro-B cable.
 
 # Getting Started
 
@@ -30,16 +32,12 @@ To install MHC, follow the [Harmony V3 MHC installation guide](https://github.co
 
 ## Configure Hardware
 
-SAM E70 Xplained Ultra board configuration depends on which programming option chosen. There are two programming options:
-1.  Programming using the Micro B Embedded Debugger (EDBG) port. Power to the board can also be supplied via this connection. 
-2. Programming using the ICD4 debugger with the ICD4/PICKit 4 Target Adapter Board (Power has to be provided from power supply in this alternative setup). 
+SAM E70 Xplained Ultra board configuration is simply a board to PC connection using a standard USB A to micro-B cable. The connection provides power and debug communication. The connection is illustrated in the image below: 
 
-The image below shows both the EDBG and the ICD4 connection options:
-
-![](images/QSG%2060%20Seconds%20Final%20Setup.png)
+![](images/cnga_hardware_connection.png)
  
 ### Configure the 4.3” WQVGA Display 
-* Disconnect the ribbon cable that connects the display to the interposer board.
+* Disconnect the ribbon cable that connects the display to the interposer board.  The board is for the MEB 2 only, and not used on the SAM E70 Xplained Ultra kit.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Bottom%20of%20WQVGA%20Display.png)
 
@@ -49,7 +47,7 @@ The image below shows both the EDBG and the ICD4 connection options:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Connecting%20Ribbon%20Cable.png)
 
-![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board. The ICD4 Debugger and ICD4/PICKit4 Adapter Board are connected as shown above.
+![Important](images/Important%20Star.png) The board and display are powered by a Micro B – USB A cable from PC to the “Debug USB” port on the E70 board.
 
 ## Run MPLABX
 
@@ -89,11 +87,11 @@ The image below shows both the EDBG and the ICD4 connection options:
 4. **Configuration Settings.** 
 * Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
 * Select for **Device Family:** drop down, `ATSAM`. 
-* Select for **Device Filter:** `same70`. 
+* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
 * Select for **Target Device:** drop down, `ATSAME70Q21B`. 
 * Click **Finish**.
 
-![Note](images/Important%20Star.png) The selection of Target Device `ATSAMA5D21` is required for this tutorial.
+![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
 ![Microchip Technology](images/cnga_new_project_dialog4.png)
 
@@ -171,11 +169,7 @@ The MHGC window will display the following image:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
-12. Launch the Pin Configuration tool and verify that the display is correctly setup:
-
-![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20Pin%20Config%20Tool.png)
-
-13. Generate the application’s code for the first time. Select the Generate Code button of MHC’s window:
+12. Generate the application’s code for the first time. Select the Generate Code button of MHC’s window:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Code.png)
 
@@ -199,25 +193,21 @@ Now the project’s initial software has been configured.
 * **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
 * **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
-14. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
+13. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-* Under **Hardware Tool**, select `ICD 4`) 
+* Under **Hardware Tool**, select `EDBG`) 
 * Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
 * Click OK.
 
-![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod.png)
-
-If you are using the Embedded Debugger (EDBG): 
-
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
-15. Select **Run Main Project**. This button will build, program, and run the application.
+14. Select **Run Main Project**. This button will build, program, and run the application.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
-16. The following image should appear on the display:
+15. The following image should appear on the display:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
 
