@@ -36,6 +36,7 @@ The **Pressed** event will change the text of the button. First, we must add the
 ![Microchip Technology](images/QSG%20Select%20ButtonWidget1.png)
 
 When finished, close the String Asset dialog.
+
 7. Select the Composer Screen Designer panel and select the **ButtonWidget1 **(“Make changes. Generate. Run”).
 
 ![Microchip Technology](images/QSG%20ARIA%20String%20Output.png)
