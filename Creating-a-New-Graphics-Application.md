@@ -197,7 +197,7 @@ Now the project’s initial software has been configured.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-* Under **Hardware Tool**, select `EDBG`) 
+* Under **Hardware Tool**, select `EDBG`. 
 * Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
 * Click OK.
 
