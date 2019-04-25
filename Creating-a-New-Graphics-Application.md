@@ -1,7 +1,7 @@
 # Summary
 
 This topic describes the basic steps to create a graphics-enabled application from scratch using
-[SAMC21N Xplained Pro Evaluation Kit](https://www.microchip.com/developmenttools/ProductDetails/atsamc21n-xpro). It starts with a blank MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
+[SAM E70 Xplained Pro Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113). It starts with a blank MPLAB® project and finishes with a graphics application equivalent to aria_quickstart.
 
 # Description
 
@@ -197,7 +197,7 @@ Now the project’s initial software has been configured.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
-* Under **Hardware Tool**, select `EDBG`) 
+* Under **Hardware Tool**, select `EDBG`. 
 * Under **Compiler Toolchain**, select XC32 compiler `V2.20`. 
 * Click OK.
 
