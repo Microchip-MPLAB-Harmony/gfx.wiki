@@ -153,17 +153,17 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
-9. In the New Project Wizard, for the Color Mode step, 
-* Select RGB_565 
+9. In the New Project Wizard, for the **Color Mode** step, 
+* Select `RGB_565` 
 * Click **NEXT**.
 
 ![Microchip Technology](images/cnga_color_mode.png)
 
-10. For the Memory Size step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
+10. For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
 ![Microchip Technology](images/cnga_memory_size.png)
 
-11. For the Project Type step, chose the second option to create a new project using a basic template:
+11. For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
 
@@ -171,7 +171,7 @@ The MHGC window will display the following image:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
-12. Generate the application’s code for the first time. Select the Generate Code button of MHC’s window:
+12. Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Code.png)
 
