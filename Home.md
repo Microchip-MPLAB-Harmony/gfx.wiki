@@ -97,7 +97,7 @@ Apps included in a release have no special status other than to run on Microchip
 * [Getting started with Configurator](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Configurator)
 * [Getting started with Composer](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Composer)
 * [Getting started with Graphics Library](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Graphics-Library)
-* [Getting started with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Display-Manager)
+* [Getting started with Display Manager](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Display-Manager)
 
 ### Next Steps
 
@@ -116,4 +116,3 @@ If you are familiar with MPLAB Harmony Graphics Suite
    *   [Creating Graphics Application on your board](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
    *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/automaate/GFX_sandbox/wiki/Migrate-aria_quickstart--v2.06-to-3.04---pic32mz_ef_sk_meb2)
    *   [Frequently Asked Questions (FAQs)](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
-
