@@ -15,9 +15,9 @@ The MPLAB Harmony Graphics Suite contains the following graphics libraries:
 
 To enable a graphics library:
 
-1. Start MHC from the MPLAB X IDE (v5.20 or higher) main menu, **click**
+* Start MHC from the MPLAB X IDE (v5.20 or higher) main menu, **click**
 _MHC>Tools>Graphics Composer_
 
-2. Under Available Components expand Graphics>Middleware, **double click**, _Aria_ or _Legato_.
+* Under Available Components expand Graphics>Middleware, **double click**, _Aria_ or _Legato_.
 
 ![Microchip Technology](images/wiki_graphics_library_mhgc.png)
