@@ -97,7 +97,7 @@ In Projects window
 
 When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
-![Microchip Technology](images/cnga_launching_configurator.PNG)
+![Microchip Technology](images/cnga_launching_configurator.png)
 
 **Configuration Database Setup** 
 
