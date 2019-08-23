@@ -18,3 +18,5 @@ The MPLAB Harmony Graphics Composer (MHGC) display manager is a graphical user i
 * From main menu, **click** _MHC>Tools>Display Manager_
 
 ![Microchip Technology](images/wiki_launch_display_manager.png)
+
+![Microchip Technology](images/wiki_display_manager.png)
