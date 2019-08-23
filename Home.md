@@ -56,7 +56,7 @@ The graphics library supports a Graphics Processor Unit (GPU) platforms. The gra
 <details><summary>Drivers</summary>
 <p>
 
-MPLAB Harmony Graphics Suite provides capability to create custom [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) for low-level hardware communication. The suite contains the following drivers:
+MPLAB Harmony Graphics Suite provides capability to create custom [graphics drivers](hhttps://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc) for low-level hardware communication. The suite contains the following drivers:
 
 * Display Controller Driver
 MPLAB Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
