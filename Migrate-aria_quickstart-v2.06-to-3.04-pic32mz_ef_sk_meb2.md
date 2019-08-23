@@ -114,10 +114,10 @@ IDE version v5.20 or higher is used
 
 Review the following before you migrate your app from earlier versions of the MPLAB Harmony Graphics Suite 2.06:
 
-* See Versions and Dependencies to understand the MPLAB Harmony version underlying each version of the MPLAB Harmony Graphics and to review guidelines for targeting your apps successfully.
+* See **Versions and Dependencies** to understand the MPLAB Harmony version underlying each version of the MPLAB Harmony Graphics and to review guidelines for targeting your apps successfully.
 
-* Review Application Compatibility to find out about runtime and retargeting changes that might affect your app and how to handle them.
+* Review **Application Compatibility** to find out about runtime and retargeting changes that might affect your app and how to handle them.
 
-* Review What's Obsolete or Deprecated in the suite to determine any types or members in your code that have been made obsolete, and the recommended alternatives.
+* Review **What's Obsolete or Deprecated** in the suite to determine any types or members in your code that have been made obsolete, and the recommended alternatives.
 
-* See What's New for descriptions of new features that you may want to add to your app.
+* See **What's New** for descriptions of new features that you may want to add to your app.
