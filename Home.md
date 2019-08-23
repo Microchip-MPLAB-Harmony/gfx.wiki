@@ -36,7 +36,7 @@ MHGC contains a number of integrated tools which support the collaboration workf
 <details><summary>Graphics Library</summary>
 <p>
 
-Graphics rendering is made available through the [graphics library](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc). The graphics library is a 2-Dimensional (2D) raster paint engine which support the drawing of a complete UI design on display modules using specific display controllers. The graphics library is specifically built to run in low-powered low-resource environments. The library contains the following components:
+Graphics rendering is made available through the [graphics library](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Graphics-Library). The graphics library is a 2-Dimensional (2D) raster paint engine which support the drawing of a complete UI design on display modules using specific display controllers. The graphics library is specifically built to run in low-powered low-resource environments. The library contains the following components:
 
 * Images
 The graphics library supports reading, decompression, and rendering of JPEG, PNG, and RAW, image formats.
@@ -56,7 +56,7 @@ The graphics library supports a Graphics Processor Unit (GPU) platforms. The gra
 <details><summary>Drivers</summary>
 <p>
 
-MPLAB Harmony Graphics Suite provides capability to create custom [graphics drivers](hhttps://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/doc) for low-level hardware communication. The suite contains the following drivers:
+MPLAB Harmony Graphics Suite provides capability to create custom [graphics drivers](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Display-Manager) for low-level hardware communication. The suite contains the following drivers:
 
 * Display Controller Driver
 MPLAB Harmony Graphics Suite Drivers supports a wide range of displays, with a focus on LCDs. From QVGA to WVGA. It support multi-layer display controller, OLED, SPI, and parallel interfaces.
