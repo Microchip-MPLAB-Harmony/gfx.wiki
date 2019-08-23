@@ -96,7 +96,7 @@ Apps included in a release have no special status other than to run on Microchip
 * [Getting started with Graphics](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Essentials)
 * [Getting started with Configurator](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Configurator)
 * [Getting started with Composer](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Composer)
-* [Getting started with Graphics Library](https://github.com/automaate/GFX_sandbox/wiki/Graphics-Library)
+* [Getting started with Graphics Library](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Graphics-Library)
 * [Getting started with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Display-Manager)
 
 ### Next Steps
