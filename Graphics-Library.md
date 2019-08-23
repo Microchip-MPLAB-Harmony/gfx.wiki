@@ -4,7 +4,7 @@ The MPLAB® Harmony Graphics Suite graphics library provides the API for renderi
 
 # Description
 
-The MPLAB® Harmony Graphics Suite provides a graphics library API for creation, management, behaviors, and event handling of graphical elements. The library provides what is needed to create embedded GUI with interactive elements, smooth visual effects and low memory footprint. 
+The MPLAB Harmony Graphics Suite provides a graphics library API for creation, management, behaviors, and event handling of graphical elements. The library provides what is needed to create embedded GUI with interactive elements, smooth visual effects and low memory footprint. 
 
 The MPLAB Harmony Graphics Suite contains the following graphics libraries:
 
@@ -13,7 +13,7 @@ The MPLAB Harmony Graphics Suite contains the following graphics libraries:
 * Microchip's Aria Graphics Library
 * Microchip's Legato Graphics Library
 
-To enable a graphics library:
+**To enable a graphics library:**
 
 * Start MHC from the MPLAB X IDE (v5.20 or higher) main menu, **click**
 _MHC>Tools>Graphics Composer_
