@@ -1,3 +1,7 @@
-* Quick Start Guides
-  * [Creating a New Graphics Application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Creating-a-New-Graphics-Application)
-  * [Adding Event to a Graphics Application ](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Adding-Event-to-a-Graphics-Application)
+* Application Guides
+   *   [Essentials](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
+   *   [Process](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
+   *   [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-QuickStart)
+   *   [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
+   *   [Migration](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration)
+   *   [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
