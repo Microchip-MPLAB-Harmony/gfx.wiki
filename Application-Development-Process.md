@@ -3,7 +3,7 @@ A collection of application development tutorials are provided with MPLAB Harmon
 
 # Description
 
-![Microchip Technology](master/images/iterative.png)
+![Microchip Technology](images/iterative.png)
 
 A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process. The development process is an iterative activity as illustrated above. A basic understanding of this process is helpful when building your own applications or referencing [GFX examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps).
 
@@ -78,7 +78,7 @@ Visual inspection of LED lights, backlight, pixel rendering is performed at this
 
 # Graphics Tutorials
 
-* [Graphics Demonstration Explained](https://github.com/automaate/GFX_sandbox/wiki/Application-Components)
+* [Graphics Demonstration Explained](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Components)
 <!--- [UI Design with MHGC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
  [Display Configuration with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
  [Code Generation with MHC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
