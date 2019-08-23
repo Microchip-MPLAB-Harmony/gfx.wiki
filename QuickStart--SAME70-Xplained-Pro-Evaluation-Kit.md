@@ -56,7 +56,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 # Creating New Project Tutorial Steps
 
-1. **Choose Project.**
+**Choose Project.**
 
 * In Categories: window, Click **Microchip Embedded**
 * In Projects window, Click **32-bit MPLAB Harmony Project**
@@ -66,7 +66,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Important](images/Important%20Star.png) If **32-bit MPLAB Harmony Project** is not visible repeat software installation steps **Install MHC** above.
 
-2. **Framework Selection.** 
+**Framework Selection.** 
 * Set **Framework Path:** to your Harmony v3 root installation directory. This path is not set by default. You must enter the path used at installation. 
 * Select **Convert to Relative Path for Configuration**
 * Click **Next**.
@@ -75,7 +75,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/quickstart_manageframework.png)
 
-3. **Project Settings.**  
+**Project Settings.**  
 * The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
 * Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
 * Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
@@ -83,7 +83,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/quickstart_namelocation.png)
 
-4. **Configuration Settings.** 
+**Configuration Settings.** 
 * Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
 * Select for **Device Family:** drop down, `ATSAM`. 
 * Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
@@ -98,7 +98,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/cnga_launching_configurator.PNG)
 
-5. **Configuration Database Setup.** 
+**Configuration Database Setup.** 
 * Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
 * Deselect all other packages.
 * Click **Launch**.
@@ -113,7 +113,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/quickstart_e70_default_pg.png)
 
-6. **Available Components BSP.**  
+**Available Components BSP.**  
 * Expand **Board Support Packages (BSPs)**. 
 * Double-click **SAM E70 Xplained Ultra BSP** component.
 
@@ -121,7 +121,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/cnga_project_graph2.PNG)
 
-7. **Available Components Template.** 
+**Available Components Template.** 
 * Expand **Graphics/Templates**. 
 * Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
 
@@ -136,7 +136,9 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/cnga_project_graph3.PNG)
 
-8. Launch the **Graphics Composer** from the MHC/Tools Menu:
+**Graphics Composer**
+
+Launch the **Graphics Composer** from the MHC/Tools Menu:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Launch%20MHGC.png)
 
@@ -152,17 +154,21 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Create%20New%20Design.png)
 
-9. In the New Project Wizard, for the **Color Mode** step, 
+In the New Project Wizard, for the **Color Mode** step, 
 * Select `RGB_565` 
 * Click **NEXT**.
 
 ![Microchip Technology](images/cnga_color_mode.PNG)
 
-10. For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
+**Memory Size**
+
+For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
 ![Microchip Technology](images/cnga_memory_size.PNG)
 
-11. For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
+**Project Type**
+
+For the **Project Type** step, chose the second option **create a new project using a basic template** and click **NEXT**.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20New%20Project%20Wizard%20New%20Project%20Type.png)
 
@@ -170,7 +176,9 @@ The MHGC window will display the following image:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Screen%20Design.png)
 
-12. Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
+**Generate Code**
+
+Generate the application’s code for the first time. Select the **Generate Code** button of MHC’s window:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Generate%20Code.png)
 
@@ -194,7 +202,9 @@ Now the project’s initial software has been configured.
 * **USER_RECENT**: The user will be prompted with a merge window for all generated files that contain recent user modifications.
 * **OVERWRITE**: All generated file content will be replaced by the contents of this generate operation. All user changes will be overwritten.
 
-13. **Project Properties dialog.**  Right mouse click on the project’s name and bring up the Project Properties dialog
+**Project Properties dialog.**
+
+Right mouse click on the project’s name and bring up the Project Properties dialog
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Modify%20Project%20Properties.png)
 
@@ -204,11 +214,15 @@ Now the project’s initial software has been configured.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Project%20Properties%20Mod2.png)
 
-14. Select **Run Main Project**. This button will build, program, and run the application.
+**Run Main Project**
+
+Select **Run Main Project**. This button will build, program, and run the application.
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Run%20Main%20Project.png)
 
-15. The following image should appear on the display:
+**UI Display**
+
+The following image should appear on the display:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Final%20Display.png)
 
