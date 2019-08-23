@@ -96,7 +96,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
-![Microchip Technology](images/cnga_launching_configurator.PNG)
+![Microchip Technology](images/cnga_launching_configurator.png)
 
 **Configuration Database Setup.** 
 * Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
@@ -107,7 +107,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
-![Microchip Technology](images/cnga_launching_configurator.PNG)
+![Microchip Technology](images/cnga_launching_configurator.png)
 
 * **Initial Project Graph**. The following will be displayed after project is loaded into MPLAB X.
 
@@ -117,15 +117,15 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 * Expand **Board Support Packages (BSPs)**. 
 * Double-click **SAM E70 Xplained Ultra BSP** component.
 
-![Microchip Technology](images/cnga_available_components1.PNG)
+![Microchip Technology](images/cnga_available_components1.png)
 
-![Microchip Technology](images/cnga_project_graph2.PNG)
+![Microchip Technology](images/cnga_project_graph2.png)
 
 **Available Components Template.** 
 * Expand **Graphics/Templates**. 
 * Double-click the **Aria Graphics w/ PDA TM4301B Display** template component. 
 
-![Microchip Technology](images/cnga_available_components2.PNG)
+![Microchip Technology](images/cnga_available_components2.png)
 
 * Several dialogs will be displayed during the process. When prompted to:
    * "...activate these components?", select Yes. 
@@ -134,7 +134,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 * **Project Graph**. The following will be displayed after all components are loaded into MPLAB X.
 
-![Microchip Technology](images/cnga_project_graph3.PNG)
+![Microchip Technology](images/cnga_project_graph3.png)
 
 **Graphics Composer**
 
@@ -158,13 +158,13 @@ In the New Project Wizard, for the **Color Mode** step,
 * Select `RGB_565` 
 * Click **NEXT**.
 
-![Microchip Technology](images/cnga_color_mode.PNG)
+![Microchip Technology](images/cnga_color_mode.png)
 
 **Memory Size**
 
 For the **Memory Size** step, accept the default Flash Memory Size and click **NEXT**. It is not recommended to change this setting for this tutorial.
 
-![Microchip Technology](images/cnga_memory_size.PNG)
+![Microchip Technology](images/cnga_memory_size.png)
 
 **Project Type**
 
@@ -184,7 +184,7 @@ Generate the application’s code for the first time. Select the **Generate Code
 
 Save the project’s configuration. Enter for **File name:** `sam_e70`.
 
-![Microchip Technology](images/cnga_save_database.PNG)
+![Microchip Technology](images/cnga_save_database.png)
 
 Select `USER_ALL` as the Merge Strategy : 
 
