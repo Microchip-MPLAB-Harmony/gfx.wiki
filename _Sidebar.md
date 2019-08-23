@@ -3,5 +3,5 @@
    *   [Process](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
    *   [Quickstart](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
    *   [Deep-Dive](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Deep-Dive)
-   *   [Migration](https://github.com/automaate/GFX_sandbox/wiki/Application-Migration)
+   *   [Migration](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Migration)
    *   [Troubleshooting](https://github.com/automaate/GFX_sandbox/wiki/Application-Troubleshooting)
