@@ -1,5 +1,5 @@
 * Application Guides
-   *   [Essentials](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
+   *   [Essentials](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Essentials)
    *   [Process](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
    *   [Quickstart](https://github.com/automaate/GFX_sandbox/wiki/Application-QuickStart)
    *   [Deep-Dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive)
