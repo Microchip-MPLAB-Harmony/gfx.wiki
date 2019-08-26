@@ -18,3 +18,7 @@ The MPLAB Harmony Configurator (MHC) makes it much easier to use the Harmony fra
 * From main menu **click** _Tools>Embbeded>MPLAB Harmony 3 Configurtor_
 
 ![Microchip Technology](images/wiki_launch_mhc.png)
+
+Example Configurator Window follows below. It contains a Project Graph, Configuration Options, Help, Available/Active Active Components, and Help sub windows.
+
+![Microchip Technology](images/wiki_configurator.png)
