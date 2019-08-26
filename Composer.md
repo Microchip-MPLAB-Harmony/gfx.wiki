@@ -19,6 +19,6 @@ _MHC>Tools>Graphics Composer_
 
 ![Microchip Technology](images/wiki_launch_mhgc.png)
 
-Example Composure Window follows below. It contains a Screen Designer - main screen, Tree View, Screens, Schemes, Widget Tool Box, Properties Editor
+An example Composure Window follows below. It contains a Screen Designer - main screen, Tree View, Screens, Schemes, Widget Tool Box, Properties Editor
 
 ![Microchip Technology](images/wiki_graphics_composer.png)
