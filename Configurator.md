@@ -19,6 +19,6 @@ The MPLAB Harmony Configurator (MHC) makes it much easier to use the Harmony fra
 
 ![Microchip Technology](images/wiki_launch_mhc.png)
 
-Example Configurator Window follows below. It contains a Project Graph, Configuration Options, Help, Available/Active Active Components, and Help sub windows.
+An example Configurator Window is shown below. It contains a Project Graph, Configuration Options, Available/Active Active Components, and Help sub windows.
 
 ![Microchip Technology](images/wiki_configurator.png)
