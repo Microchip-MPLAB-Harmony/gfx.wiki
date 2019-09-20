@@ -8,7 +8,7 @@ This guide is to help migrate the graphics application configuration pic32mz_ef_
 This section gives a brief description hardware requirements and setup information.
 
 ### Requirements
-[PIC32MZ Embedded Connectivity with FPU (EF) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/dm320007#additional-summary)
+* [PIC32MZ Embedded Connectivity with FPU (EF) Starter Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/dm320007#additional-summary)
 * [Multimedia Expansion Board II](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320005-5)
 
 ### Hardware Setup
