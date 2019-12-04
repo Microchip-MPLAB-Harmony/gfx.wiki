@@ -1,24 +1,15 @@
-# Summary
+# ![Microchip Technology](images/mhgs.png) MPLAB® Harmony Configurator (MHC)
 
-The MPLAB® Harmony Configurator (MHC) tool is provided to assist in the development of a Harmony application.
+[MHC](https://microchipdeveloper.com/harmony3:mhc-overview#overview) is a graphical user interface for MPLAB Harmony Framework. Specific to graphics, it generates code specific to user input for all graphics software drivers (e.g.: touch, display, and gpu) and images, fonts, and strings that you may need for your project.
 
-# Description
+***
 
-The MPLAB Harmony Configurator (MHC) makes it much easier to use the Harmony framework. This menu-driven and graphical user interface is an MPLAB® X IDE plug-in module that extends the functionality of the IDE. It takes care of the overhead and overall structure of Harmony based projects, allowing you to focus on generating the code for your specific application.
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
-### The Configurator supports:
-* Adding of Components to project.
-* Configuration of Components
-* Generation of Harmony source files
-* Project saving, exporting, and importing
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
 
-**To envoke MPLAB Harmony Configurator:**
+***
 
-* Start MHC from the MPLAB X IDE (v5.20 or higher) main menu
-* From main menu **click** _Tools>Embbeded>MPLAB Harmony 3 Configurtor_
-
-![Microchip Technology](images/wiki_launch_mhc.png)
-
-An example Configurator Window is shown below. It contains a Project Graph, Configuration Options, Available/Active Active Components, and Help sub windows.
-
-![Microchip Technology](images/wiki_configurator.png)
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
