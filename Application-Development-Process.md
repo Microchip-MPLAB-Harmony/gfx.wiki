@@ -1,13 +1,12 @@
-# Summary
-A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process.
+# ![Microchip Technology](images/mhgs.png) Application Development Process
 
-# Description
+A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process.
 
 ![Microchip Technology](images/iterative.png)
 
-A collection of application development tutorials are provided with MPLAB Harmony Graphics Suite to help users develop graphics applications using the MPLAB Harmony Graphics Suite development process. The development process is an iterative activity as illustrated above. A basic understanding of this process is helpful when building your own applications or referencing [GFX examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps).
+The development process is an iterative activity as illustrated above. A basic understanding of this process is helpful when building your own applications or referencing [GFX examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps).
 
-Note: Complete applications are part of each MPLAB Harmony distribution. Visit [quickstart examples](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature examples](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information. Each application contains a architecture diagram, project graphics, building instructions, and hardware configuration documentation. See: [Graphics Demonstration Explained](https://github.com/automaate/GFX_sandbox/wiki/Application-Components).
+Note: Complete applications are part of each MPLAB Harmony distribution. Visit [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx/00548.html) and [feature examples](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) for more information. Each application contains a architecture diagram, project graphics, building instructions, and hardware configuration documentation.
 
 # MPLAB Harmony Graphics Suite Development Process
 
@@ -60,11 +59,11 @@ Not only are components connected to software modules, but connected to hardware
 
 ![Microchip Technology](images/deep-dive_e70_touch_pins.png)
 
-Note: There are two macro based components for Microchip hardware:  Board Support Support (BSP) and Graphics Templates. They are used to auto-set components, its dependencies, options, and pins based on the device selected. Graphics Templates specifically set specific graphics connectivity such as display boards, external memory, touch input, and run-time RTOS support. These packages are not required, but are provided for ease-of-use. See: [deep-dive](https://github.com/automaate/GFX_sandbox/wiki/Application-Deep-Dive) to understand how to manually establish  connectivity using your hardware.
+Note: There are two macro based components for Microchip hardware:  Board Support Support (BSP) and Graphics Templates. They are used to auto-set components, its dependencies, options, and pins based on the device selected. Graphics Templates specifically set specific graphics connectivity such as display boards, external memory, touch input, and run-time RTOS support. These packages are not required, but are provided for ease-of-use. See: [Build a New Applicaton](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Build-a-New-Application) to understand how to manually establish  connectivity using your hardware.
 
 ## Display Managing
 
-A UI application cannot be visual until the display component has its correct properties managed. After the configuration process, development continues with [display manager](https://github.com/automaate/GFX_sandbox/wiki/Display-Manager). The MPLAB Harmony Configurator (MHC) contains a display driver creation and management tool to support the interface to a variety of industry displays. It provides everything needed to support the rendering of pixel on your display.
+A UI application cannot be visual until the display component has its correct properties managed. After the configuration process, development continues with [display manager](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Display-Manager). The MPLAB Harmony Configurator (MHC) contains a display driver creation and management tool to support the interface to a variety of industry displays. It provides everything needed to support the rendering of pixel on your display.
 
 ## Code Generation
 
@@ -78,29 +77,20 @@ Visual inspection of LED lights, backlight, pixel rendering is performed at this
 
 # Graphics Tutorials
 
-* [Graphics Demonstration Explained](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Components)
-<!--- [UI Design with MHGC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
- [Display Configuration with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
- [Code Generation with MHC](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
- [Run-time Exceptions with Legato Graphics Library](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
-[Run-time Exceptions with Display Driver](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
-[Evaluation and Peformance](https://github.com/automaate/GFX_sandbox/wiki/Graphics-with-Legato-Graphics-Library)
--->
+* [Application-Components](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Components)
 
 ### Next Steps
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials.
+* Learn about our graphics [quickstart guides](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
 
-* [Getting Started with MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
-* [MPLAB Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
-* [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
+***
 
-If you are new to MPLAB Harmony Graphics Suite, you should probably start with these tutorials.
-* [Getting Started with MPLAB Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
-* [Creating a New Graphics Application in MHC](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
 
-If you are familiar with MPLAB Harmony Graphics Suite
-   *   [Creating Graphics Application on your board](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Deep-Dive)
-   *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Migrate-aria_quickstart-v2.06-to-3.04-pic32mz_ef_sk_meb2)
-   *   [Frequently Asked Questions (FAQs)](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Troubleshooting)
+***
+
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
