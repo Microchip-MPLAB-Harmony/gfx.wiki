@@ -43,7 +43,7 @@ Before you begin you must install the following tools:
 
 ![Microchip Technology](images/existingproj1.png)
 
-2. Navigate to the **`apps`/`aria_<_feature_>/firmware`** and select one of the MPLAB X feature projects. Then click **Open Project** button.
+2. Navigate to the **`apps`/`aria_<_feature_>/firmware`** and select one of the [MPLAB X feature projects](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html). Then click **Open Project** button.
 3. Under **Projects** Right-click project name, select **Set as Main Project**.
 
 ## Step 3: Launch MPLAB Harmony Configurator (MHC)
