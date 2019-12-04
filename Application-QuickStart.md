@@ -1,42 +1,33 @@
-# Summary
-A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly.
+# ![Microchip Technology](images/mhgs.png)  Application Quickstarts
 
-# Description
+A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users understand and create applications quickly. These guides were created using Microchip [supported development boards](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Supported-Development-Boards). 
 
-A collection of application quickstart tutorials are provided with MPLAB Harmony Graphics Suite to help users create applications quickly on [Microchip Development Kits](https://www.microchip.com/design-centers/graphics/development-boards). These applications are helpful, users take advantage of them to quickly get information about the suite and development kits. 
-
-These quickstart tutorials are designed to use existing Board Support Packages (BSPs) and Graphics Template components. These components are scripts which auto-load into the project necessary Harmony components, make appropriate connections to other components, and configure static and run-time properties. With just a few clicks an application is available for use.
+Although these guides run on Microchip boards, customers are free to reference our solutions to enable their custom designs.
 
 Note: Complete applications are part of each MPLAB Harmony distribution. Visit the [quickstart apps](https://github.com/Microchip-MPLAB-Harmony/gfx/tree/master/apps) and [feature apps](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps) for more information.
 
-### QuickStart Application Demonstrate
+### QuickStart Applications Demonstrate
 * Preferred Harmony Practices
 * Example Board Support Package (BSP)
 * Detailed Pin Configuration
 * Recommended Peripheral and external device communication
 
-# QuickStart Tutorials
+# QuickStart Application Guides
 
-<!---
-* [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/QuickStart-SAME70-Xplained-Pro-Evaluation-Kit)
--->
-* [QuickStart on SAME70 Xplained Pro Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/QuickStart--SAME70-Xplained-Pro-Evaluation-Kit)
+* Get started quickly running a [pre-built quickstart application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Quickstart-Pre-built-Applications
+)
+* Check out features and signature UIs with a [feature application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Feature-Applications)
+* Create your own [board support application](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Quickstart-Board-Support-Application)
+* Learn how to [build new applications](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Build-a-New-Application) quickly
 
+***
 
-### Next Steps
+If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
-If you are new to MPLAB Harmony, you should probably start with these tutorials.
+* [MPLAB® Harmony v3 software framework](https://microchipdeveloper.com/harmony3:start) 
+* [MPLAB® Harmony v3 Configurator Overview](https://microchipdeveloper.com/harmony3:mhc-overview)
+* [Create a New MPLAB® Harmony v3 Project](https://microchipdeveloper.com/harmony3:new-proj)
 
-* [Getting Started with MPLAB Harmony 3](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki) 
-* [MPLAB Harmony Configurator User Guide](https://github.com/Microchip-MPLAB-Harmony/mhc/wiki)
-* [Create your first peripheral library (PLIB) project](https://github.com/Microchip-MPLAB-Harmony/Microchip-MPLAB-Harmony.github.io/wiki/Create-your-first-peripheral-library-(PLIB)-project). 
+***
 
-If you are new to MPLAB Harmony Graphics Suite, you should probably start with these tutorials.
-* [Getting Started with MPLAB Harmony Graphics Suite](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Development-Process)
-* [Creating a New Graphics Application in MHC](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
-
-
-If you are familiar with MPLAB Harmony Graphics Suite
-   *   [Creating Graphics Application on your board](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Deep-Dive)
-   *   [Migrate an application from Harmony v2.06 to v3.04](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Migrate-aria_quickstart-v2.06-to-3.04-pic32mz_ef_sk_meb2)
-   *   [Frequently Asked Questions (FAQs)](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Troubleshooting)
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).
