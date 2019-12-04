@@ -1,8 +1,8 @@
-## Summary
+# ![Microchip Technology](images/mhgs.png) Application Essentials
+
 MPLAB Harmony Graphics Suite is a embedded graphics library development tool for Microchip devices. It contains programmable elements found in most embedded graphics libraries.
 
-## Description
-If you are new to designing or development embedded graphics, this guide provides definitions of basic concepts found in most discussions.
+If you are new to designing or developing embedded graphics, this guide provides definitions of basic concepts found in most discussions.
 
 <details><summary>Essentials</summary>
 <p>
