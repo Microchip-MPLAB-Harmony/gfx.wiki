@@ -82,11 +82,11 @@ Apps included in a release have no special status other than to run on Microchip
 
 ## Graphic Suite Tutorials
 
-* [Getting started with Application Essentials](https://github.com/automaate/GFX_sandbox/wiki/Application-Essentials)
-* [Getting started with Configurator](https://github.com/automaate/GFX_sandbox/wiki/Configurator)
-* [Getting started with Composer](https://github.com/automaate/GFX_sandbox/wiki/Composer)
-* [Getting started with Graphics Library](https://github.com/automaate/GFX_sandbox/wiki/Graphics-Library)
-* [Getting started with Display Manager](https://github.com/automaate/GFX_sandbox/wiki/Display-Manager)
+* [Getting started with Application Essentials](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Essentials)
+* [Getting started with Configurator](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Configurator)
+* [Getting started with Composer](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Composer)
+* [Getting started with Graphics Library](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Graphics-Library)
+* [Getting started with Display Manager](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Display-Manager)
 
 ***
 
