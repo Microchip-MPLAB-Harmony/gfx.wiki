@@ -2,14 +2,11 @@
 
 Working applications on productized development boards are a key enabler for customers. MPLAB Harmony Graphics Suite contains two sets of working examples:  **quickstart applications** and **feature applications**. 
 
-
-The tables below are a pairing of applications and development boards are provided with MPLAB® Harmony Graphics Suite to offer pre-built device support examples. 
-
-Customers can use these examples as working reference designs.
+The tables below are a pairing of working applications and development boards available. Customers are encourage to reference these for their designs.
 
 ## Quickstart Examples
 
-Quickstart applications demonstrate rendering of a simple UI onto a display. Touch is supported on most quickstart applications. With an exception for aria_flash, which is a utility application to support external quickstart assets.
+Quickstart applications demonstrate rendering of a simple UI onto a display. With an exception for aria_flash, which is a utility application to support external quickstart assets. Touch is supported on most quickstart applications.
 
 The following table below lists [ quickstart applications](https://microchip-mplab-harmony.github.io/gfx/00548.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx/00548.html).
 
@@ -21,10 +18,8 @@ The following table below lists [ quickstart applications](https://microchip-mpl
 | [blank_quickstart](https://microchip-mplab-harmony.github.io/gfx/00002.html)             |   |   |   |   |   | x |   |  |
 | [legato_quickstart](https://microchip-mplab-harmony.github.io/gfx/00003.html)            |   |   | x | x |   | x | x | x |
 
-
 ## Feature Examples
 Feature applications demonstrate key features, advance capabilities, or offer a signature 'look n feel'.
-
 
 The following table below lists [feature applications](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html) built using MPLAB Harmony Graphics Suite and the development boards on which they run. To find a detailed description of these applications, see [Examples and Demonstrations](https://microchip-mplab-harmony.github.io/gfx_apps/00039.html).
 
