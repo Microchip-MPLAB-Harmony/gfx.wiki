@@ -145,7 +145,7 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20MHGC%20Welcome%20Dialog.png)
 
-![Important](https://github.com/automaate/GFX_sandbox/blob/master/images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
+![Important](images/Important%20Star.png) If the Welcome Dialog does not appear, it is because it had been disabled previously.  The Welcome Dialog can be re-enabled by using MHGC’s File > Settings > General menu:
 
 ![Microchip Technology](images/QSG%2060%20Seconds%20Reenable%20Welcome%20Dialog.png)
 

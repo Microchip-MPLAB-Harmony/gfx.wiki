@@ -70,9 +70,9 @@ MHC will include all the MPLAB Harmony library files and generate the code based
 
 ***
 ## Next Steps
-* Build and decompose our [feature applications](https://github.com/automaate/GFX_sandbox/wiki/Feature-Applications)
-* Understand our [board support facilities](https://github.com/automaate/GFX_sandbox/wiki/Quickstart-Board-Support-Application)
-* Learn how to [build a new applications](https://github.com/automaate/GFX_sandbox/wiki/Build-New-Application)
+* Build and decompose our [feature applications](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Quickstart-Pre-built-Applications)
+* Understand our [board support facilities](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Quickstart-Board-Support-Application)
+* Learn how to [build a new applications](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Build-a-New-Application)
 
 ***
 If you are new to MPLAB Harmony, you should probably start with these tutorials:
@@ -83,4 +83,4 @@ If you are new to MPLAB Harmony, you should probably start with these tutorials:
 
 ***
 
-**Is this page helpful**? Send [feedback](https://github.com/automaate/GFX_sandbox/issues).
+**Is this page helpful**? Send [feedback](https://github.com/Microchip-MPLAB-Harmony/gfx/issues).

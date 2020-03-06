@@ -13,7 +13,7 @@ Note: Complete applications are part of each MPLAB Harmony distribution. Visit t
 # Build New Application Guides
 
 <!---
-* [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/automaate/GFX_sandbox/wiki/QuickStart---SAMC21N-Xplained-Pro-Evaluation-Kit)
+* [QuickStart on SAMC21N Xplained Pro Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/QuickStart-SAMC21N-Xplained-Pro-Evaluation-Kit)
 -->
 * [QuickStart on SAM E70 Xplained Ultra Evaluation Kit](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/QuickStart-SAME70-Xplained-Ultra-Evaluation-Kit)
 * [QuickStart on SAM E54 Xplained Pro Evaluation Kit-SSD1963](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/QuickStart-on-SAME54-Xplained-Pro-Evaluation-Kit--SSD1963)
