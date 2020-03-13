@@ -7,7 +7,8 @@ The demonstration will render the following image on the display:
 
 ![Microchip Technology](images/deep-dive_running.png)
 
-<details><summary>Who should use this guide</summary>
+### Who should use this guide
+<details><summary>Audience</summary>
 <p>
 
 This guide is intended for developers who are building applications on a custom SAME70 board similar to or the same as the [SAM E70 Xplained Ultra Evaluation Kit](https://www.microchip.com/DevelopmentTools/ProductDetails/PartNO/DM320113) and the [ WQVGA Display Module (AC320005-4)](https://www.microchip.com/Developmenttools/ProductDetails/AC320005-4). 
@@ -15,8 +16,8 @@ This guide is intended for developers who are building applications on a custom 
 </p>
 </details>
 
-
-<details><summary>What this guide contains</summary>
+### What this guide contains
+<details><summary>About</summary>
 <p>
 You will build a simple application that displays an image and touch button. It starts with the creation of a new MPLAB® project and finishes with a graphics application equivalent to aria_quickstart. Here are the primary steps to create a graphics application for your SAME70 hardware:
 
@@ -32,6 +33,7 @@ You will build a simple application that displays an image and touch button. It 
 </p>
 </details>
 
+### Materials you will need
 <details><summary>Materials you will need</summary>
 <p>
 
