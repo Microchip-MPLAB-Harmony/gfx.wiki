@@ -116,13 +116,14 @@ MPLAB X IDE v5.20, MPLAB XC32 Compiler v2.20, MPLAB Harmony v3.5.0
 
 ![Microchip Technology](images/pic32_mzda_newprj4.png)
 
-> **_NOTE:_** The **New Project Wizard** opens a Configuration Database Setup window to allow you to review the packages that will be used by the current project.
+* When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
-6. While the MHC tool launches, it will ask for the packages to be loaded. In the **Load** checkboxes list, select the **gfx**, **core**, and **bsp** packages and unselect all other packages.
+![Microchip Technology](images/cnga_launching_configurator.png)
 
-![Microchip Technology](images/pic32_mzda_launch_step.png)
+6. **Configuration Database Setup.**
+* Click **Launch**.
 
-Click **Launch** to launch the MHC Configurator tool with the selected packages.
+![Microchip Technology](images/pic32_mzda_config_db_setup.png)
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 

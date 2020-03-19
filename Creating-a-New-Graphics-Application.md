@@ -77,34 +77,32 @@ SAM E70 Xplained Ultra board configuration is simply a board to PC connection us
 ![Microchip Technology](images/cnga_new_project_dialog2.png)
 
 3. **Project Settings.**  
-* The **Location:** field is set by default, it is not recommended to change this setting for this tutorial.
-* Set **Folder:** field to `sam_e70`. This will be the name of the MPLAB X project folder configured for SAM E70. 
-* Set **Name:** field to `new_app`. This will be the name of your application displayed in MPLAB X. 
+* Set **Location:** field to `C:\microchip\harmony\v3`.
+* Set **Folder:** field to `same70`. This will be the name of the MPLAB X project folder configured for SAM E70.
+* Set **Name:** field to `my_board`. This will be the name of your application displayed in MPLAB X.
 * Click **Next**.
 
-![Microchip Technology](images/cnga_new_project_dialog3.png)
+![Microchip Technology](images/sam70_newprj3.png)
 
 4. **Configuration Settings.** 
-* Set **Name:** field to `sam_e70`. This will create a sam_e70 folder for configuration settings.
-* Select for **Device Family:** drop down, `ATSAM`. 
-* Select for **Device Filter:** `same70`. This optional step helps narrow the possible device target selections to only this family.
+* Set **Name:** field to `same70`. This will create a sam_e70 folder for configuration settings.
+* Select for **Device Family:** drop down, `ATSAM`. This optional step helps narrow the possible Device Filters selections to AT SAM.
+* Select for **Device Filter:** `same70`. This optional step helps narrow the possible Target Device selections to only this family.
 * Select for **Target Device:** drop down, `ATSAME70Q21B`. 
 * Click **Finish**.
 
 ![Note](images/Important%20Star.png) The selection of Target Device `ATSAME70Q21B` is required. The device name will enable the listing of the supported BSP specific for this board later in this tutorial. Using a different device may not give any selections for the BSP.
 
-![Microchip Technology](images/cnga_new_project_dialog4.png)
+![Microchip Technology](images/sam70_newprj4.png)
 
 * When **Finish** is clicked, the following message may be displayed while the configuration database setup dialog is loaded.
 
 ![Microchip Technology](images/cnga_launching_configurator.png)
 
 5. **Configuration Database Setup.** 
-* Select the following packages to load into the project:  `gfx`, `core`, and `bsp`.
-* Deselect all other packages.
 * Click **Launch**.
 
-![Microchip Technology](images/cnga_config_db_setup.png)
+![Microchip Technology](images/same70_config_db_setup.png)
 
 * **Launching MPLAB Harmony Configurator**. The following message will be displayed while the project is loaded into MPLAB X.
 
