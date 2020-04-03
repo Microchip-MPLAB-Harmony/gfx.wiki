@@ -22,7 +22,7 @@ Note: some changes in the MPLAB Harmony Graphics Suite require changes to your c
 # Migration Tutorials
 
 * [Migrate aria_quickstart v2.06 pic32mz_ef_sk_meb2 => GFX v3.4](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Migrate-aria_quickstart-v2.06-to-3.04-pic32mz_ef_sk_meb2)
-
+* [Migrate aria_qs_e70_xu_tm4301b to Legato](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Migrate-aria_qs_e70_xu_tm4301b-to-legato)
 
 ***
 
