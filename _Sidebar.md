@@ -4,3 +4,6 @@
    *   [Quickstart](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-QuickStart)
    *   [Migration](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Migration)
    *   [Troubleshooting](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Troubleshooting)
+* Driver Guides
+   *   [Essentials](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Driver-Essentials)
+   *   [QuickStart](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Driver-Quickstart)
