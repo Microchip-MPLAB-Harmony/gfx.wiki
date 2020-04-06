@@ -6,4 +6,5 @@
    *   [Troubleshooting](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Application-Troubleshooting)
 * Driver Guides
    *   [Essentials](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Driver-Essentials)
+   *   [Process](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Driver-Development-Process)
    *   [QuickStart](https://github.com/Microchip-MPLAB-Harmony/gfx/wiki/Driver-Quickstart)
