@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) How to create a New Project
+# ![Microchip Technology](images/mhgs.png) How to Create a Simple Design Using the Project Wizard
 
 ## New Project Wizard
 

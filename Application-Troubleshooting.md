@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Application Troubleshooting
+# ![Microchip Technology](images/mhgs.png) Troubleshooting FAQ
 
 A collection of MPLAB® Harmony Graphics Suite Frequently Asked Questions (FAQs) and answers are provided for additional support on application development.
 

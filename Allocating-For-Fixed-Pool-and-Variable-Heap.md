@@ -24,7 +24,7 @@ These settings are generated into legato_config.h and are used in legato_memory.
 ![Microchip Technology](images/lcug_scratch_buffer_memory_file.png)
 
 
-By default, for performance, the memory in both the Fixed Pool and Variable Heap are not zero-ed.  Widget using dirty recycled memory can sometimes lead to unexpected behavior after screen transitions.  Setting Zerosize allocation can be an option to address this.  
+By default, for performance, the memory in both the Fixed Pool and Variable Heap are not zero-ed.  Widget using dirty recycled memory can sometimes lead to unexpected behavior after screen transitions.  Setting Zero-sized allocation can be an option to address this.  
 
 The Debug allocator setting is available as an option for to debug graphics memory allocation.  When enabled, memory allocation information is added to the generated code, which can then be routed to external console.
 

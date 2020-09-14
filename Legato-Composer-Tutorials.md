@@ -13,7 +13,7 @@ These tutorials provide how-to guides and best practices for using Legato Compos
     * [How to Manage Colors](./How-to-Manage-Colors)
     * [How to add Interaction](./How-to-Add-Interaction)
 
-### Advanced Composer Tutorials
+### Advanced Topics
 
 * [How to Manage Memory](./How-to-Manage-Memory)
 * [How to Show Dynamic Labels](./How-to-Show-Dynamic-Labels)

@@ -16,7 +16,7 @@ For information about the accessibility of this product, see [Accessibility Feat
 
 * [Getting Started](./Getting-Started-with-Composer)
 * [Understanding Composer](./Understanding-Composer)
-* [Tutorials](./Legato-Composer-Tutorials)
+* [How-To Guides and Advanced Topics](./Legato-Composer-Tutorials)
 <!---
 * [Explore Legato Composer](./UserGuide-LGC_ExploreLegatoComposer)
 -->

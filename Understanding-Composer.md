@@ -1,9 +1,9 @@
 # ![Microchip Technology](images/mhgs.png) Understanding Legato Composer
 
 
-## Overview of the User Interface
+## <b>Overview of the User Interface</b>
 
-Legato composer includes everything you need to create a UI design. It provides a gallary of widgets and containers. It supports multiple screens and layers. It provides property editors color schemes and objects. It is capable of creating designs that run on all Microchip hardware and a wide range of display resolutions. 
+Legato Composer includes everything you need to create a UI design. It provides a gallary of widgets and containers. It supports multiple screens and layers. It provides property editors color schemes and objects. It is capable of creating designs that run on all Microchip hardware and a wide range of display resolutions. 
 
 Referencing the image below, take a few moments to familiarize yourself with the main sections of the Legato composer workspace: 
 
@@ -19,61 +19,61 @@ containers, input and display widgets. These are used to define user-interface.
 
 # ![Microchip Technology](images/lcug_legato_composer.png)
 
-## Overview of the Workflow
+## <b>Overview of the Workflow</b>
 
-The workflow to develop an Legato composer application is conceptually similar to developing a MHC-only application.  The following list provides an overview of the process to build an Legato composer app.
+The workflow to develop an Legato Composer design is conceptually similar to developing a MHC-only application.  The following list provides an overview of the process to build an Legato composer app.
 
 1. Set up your workspace - This is the phase, which includes Harmony3 and MHC, you probably already finished. Launch composer and create a project.
 
 2. Design your UI - For a walkthrough with Legato composer that teaches some development fundamentals, check out tutorial [How to create a New Project](./How-to-Use-New-Project-Wizard). 
 
-3. Save your Legato composer project and generate your composer files.
+3. Save your Legato Composer design and generate the design files.
 
 4. Generate, Build and Run - Save your MHC project and generate your application files and run your application.
 
-## Overview of the application files
+## <b>Overview of the Application files</b>
 
 Best practices for user generated files are contained below. See table for complete understanding:
 
 | Source | Description | Location |
-| ---- | ----------- | -------- |
-| tool generated | Legato library and UI design files | src/config/default/gfx/legato/generated |
-|  user generated | User business logic files  UI screen files| src/screen0/app_screen0.c src/screen1/app_screen1.c |
-| tool generated | Legato Project files .legato_generate_cache.zip *\<project\>*.zip |  src/config |
+| ------ | ----------- | -------- |
+| Tool generated | Legato library and UI design files | src/config/default/gfx/legato/generated |
+|  User generated | User business logic files  UI screen files| src/screen0/app_screen0.c src/screen1/app_screen1.c |
+| Tool generated | Legato Project files .legato_generate_cache.zip *\<project\>*.zip |  src/config |
 
 
-### About the Main menu bar
+### <b>About the Main menu bar</b>
 
-contains menus that you can use to perform these tasks:
+Contains menus that you can use to perform these tasks:
 
-* open, save, import, and generate designer files
+* Open, Save, Import, and Generate design files
 * set object clipping and display language preferences
 * set project properties, launch event manager, memory tools
 * add assets for images, fonts, strings, and palette
 * manage user interface windows
 * set display and usage preferences for composure
 
-### About the Toolbar
+### <b>About the Toolbar</b>
 
-contains icons that you can click to perform commonly used tasks such as saving files and generating code.
+Contains icons that you can click to perform commonly used tasks such as saving files and generating code.
 
-### About the Screen Designer Window
+### <b>About the Screen Designer Window</b>
 
-contains one or more screens that you create and design in composer.
+Contains one or more screens that you create and design in composer.
 
-### About Screens
+### <b>About Screens</b>
 
-creates one or more screens that you add to the designer window
+Creates one or more screens that you add to the designer window
 
-### About the Screen Tree
+### <b>About the Screen Tree</b>
 
 maintains a tree list of screen items which includes layers and tool box objects.
 
-### About the Schemes and Scheme Editor
+### <b>About the Schemes and Scheme Editor</b>
 
 creates one or more schemes that can be assigned to objects
 
-### About the Tool Box and Object Editor
+### <b>About the Tool Box and Object Editor</b>
 
 contains gallery of container and objects icons that you can drag onto the designer work area to add to the design. 
 

@@ -1,4 +1,4 @@
-# ![Microchip Technology](images/mhgs.png) Driver Essentials
+# ![Microchip Technology](images/mhgs.png) Driver Fundamentals
 
 MPLAB Harmony Graphics Suite contains driver support for PIC32 and SAM peripheral on-chip hardware graphics controllers, direct-drive software graphics controllers and 3rd-party off-chip hardware graphics controllers. This article discusses the essentials of the graphics display driver framework and the pre-built graphics drivers used in applications on Microchip [supported development boards](Supported-Development-Boards).
 
