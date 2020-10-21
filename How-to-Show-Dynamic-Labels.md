@@ -134,7 +134,7 @@ d.	In the **APP_Tasks()** function, add the following code to allocate the tempo
     //Assign a font to the string object. The font must contain all the glyphs/characters
     //that will be used in the dynamic string. In the case of a numeric counter, it needs
     //to have all the numbers (0-9)
-    counterString.fn->setFont(&counterString, leStringTable_GetStringFont(leGetState()->stringTable, string_CounterString, 0));            
+    counterString.fn->setFont(&counterString, leStringTable_GetStringFont(leGetState()->stringTable, stringID_CounterString, 0));            
 
 ![Microchip Technology](images/sdl_app_tasks.png)
 
