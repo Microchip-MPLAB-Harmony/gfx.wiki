@@ -1,8 +1,10 @@
 * Applications
    *   [Fundamentals](Application-Essentials)
+   *   [Development Process](Application-Development-Process)
+       * [MPLAB X IDE](Development-Using-MPLABX)
+       * [IAR X IDE](Development-Using-IAR)
    *   [Quickstart](Application-QuickStart)
    *   [Demonstrations](Application-Demonstrations)
-   *   [Development Process](Application-Development-Process)
    *   [Migration](Application-Migration)
 * Drivers
    *   [Fundamentals](Driver-Essentials)
@@ -19,6 +21,7 @@
        *   [JPEG Decoding](Managing-Memory-For-JPEG-Decoding)
        *   [PNG Decoding](Managing-Memory-For-PNG-Decoding)
    *   [Dynamic Strings](How-to-Show-Dynamic-Labels)
+   *   [Display Orientation](Changing-UI-Orientation)
 * Troubleshooting
    *   [FAQ](Troubleshooting-FAQ)
 * Release

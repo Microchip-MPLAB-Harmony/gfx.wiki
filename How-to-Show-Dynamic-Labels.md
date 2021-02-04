@@ -57,12 +57,13 @@ b.	Under the **Glyphs** tab, add a **Glyph Range** and set the **Starting Charac
 
 ![Microchip Technology](images/sdl_design.png)
 
-12.	Now we’ll enable the events callback function that will get called when the button on the screen is pressed.
+12.	Now enable the events callback function that will get called when the button on the screen is pressed.
 13.	In Composer, select the SloganButton widget (**Modify. Generate. Run.**) 
 
 ![Microchip Technology](images/sdl_modify_gen_run.png)
 
 14.	In the Button Properties window, do the following:
+
 a.	Check the **Pressed** checkbox.
 
 ![Microchip Technology](images/sdl_button_props.png)
