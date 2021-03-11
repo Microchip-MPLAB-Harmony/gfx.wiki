@@ -1,29 +1,9 @@
-* Applications
-   *   [Fundamentals](Application-Essentials)
-   *   [Development Process](Application-Development-Process)
-       * [MPLAB X IDE](Development-Using-MPLABX)
-       * [IAR X IDE](Development-Using-IAR)
-   *   [Quickstart](Application-QuickStart)
-   *   [Demonstrations](Application-Demonstrations)
-   *   [Migration](Application-Migration)
-* Drivers
-   *   [Fundamentals](Driver-Essentials)
-   *   [QuickStart](Driver-Quickstarts)
-   *   [Development Process](Driver-Development-Process)
 * User Guides
-   *   [Legato Graphics Composer](UserGuide-LegatoComposer)
+   *   [Graphics User Guides](https://microchip-mplab-harmony.github.io/gfx/documentation.html)
 * Documentation
    *   [Legato Library APIs](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/index.html)
-* Advanced Topics
-   *   [Memory Management](How-to-Manage-Memory)
-       *   [Scratch Buffer](Adjusting-Scratch-Buffer-Size)
-       *   [Fixed Pool & Variable Heap](Allocating-For-Fixed-Pool-and-Variable-Heap)
-       *   [JPEG Decoding](Managing-Memory-For-JPEG-Decoding)
-       *   [PNG Decoding](Managing-Memory-For-PNG-Decoding)
-   *   [Dynamic Strings](How-to-Show-Dynamic-Labels)
-   *   [Display Orientation](Changing-UI-Orientation)
 * Troubleshooting
-   *   [FAQ](Troubleshooting-FAQ)
+   *   [FAQ](https://microchip-mplab-harmony.github.io/gfx/documentation.html)
 * Release
-   *   [Relase Notes](https://github.com/Microchip-MPLAB-Harmony/gfx/blob/master/release_notes.md)
+   *   [Relase Notes](https://microchip-mplab-harmony.github.io/gfx/release_notes.html)
    *   [Post-Release Errata](Issues-and-Errata)
