@@ -1,7 +1,7 @@
 * User Guides
    *   [Graphics User Guides](https://microchip-mplab-harmony.github.io/gfx/documentation.html)
 * Documentation
-   *   [Legato Library APIs](https://microchip-mplab-harmony.github.io/gfx/docs/legato/html/index.html)
+   *   [Legato Library APIs](https://microchip-mplab-harmony.github.io/gfx/documentation.html)
 * Troubleshooting
    *   [FAQ](https://microchip-mplab-harmony.github.io/gfx/documentation.html)
 * Release

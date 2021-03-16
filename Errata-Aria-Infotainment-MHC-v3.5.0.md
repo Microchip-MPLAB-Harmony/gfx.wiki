@@ -2,7 +2,7 @@
 
 ## Issue
 
-There is a known issue regenerating code for [Aria Infotainment demo applications](https://microchip-mplab-harmony.github.io/gfx/docs/aria/html/frames.html?frmname=topic&frmfile=00017.html) using [MHC v3.5.0 or newer](https://microchip-mplab-harmony.github.io/mhc/release_notes.html) will result in build error.
+There is a known issue regenerating code for [Aria Infotainment demo applications](https://github.com/Microchip-MPLAB-Harmony/gfx_apps/tree/master/apps/aria_infotainment/firmware) using [MHC v3.5.0 or newer](https://github.com/Microchip-MPLAB-Harmony/mhc/blob/v3.5.1/release_notes.md) will result in build error.
 
 Previous versions of MHC generate macros only for the custom names assigned to GPIO pins in the Pin Settings window. If a custom name was assigned to a pin configured for a peripheral function (example UART TX), no preprocessor macros were generated. However, there are situations where generating preprocessor macros for pins configured for peripheral function is necessary – for example in case of I2C bootloader that needs to read the status of I2C SDA line to decide whether to remain in bootloader or not. To address this, macros were added in MHC v3.5.0 for pins configured as a peripheral function.
 
